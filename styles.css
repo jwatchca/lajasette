@@ -112,7 +112,7 @@ a:hover {
 .entete-int {
   max-width: 1080px;
   margin: 0 auto;
-  padding: 0.7rem 1rem 0.3rem;
+  padding: 0.5rem 1rem 0.2rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -127,13 +127,28 @@ a:hover {
 
 .logo-img {
   display: block;
-  height: 92px;
+  height: 80px;
   width: auto;
 }
 
+/* Mobile : l'en-tête ne suit plus le défilement (il occupait un tiers de
+   l'écran en position fixe) et tout se compacte. */
 @media (max-width: 640px) {
+  .entete {
+    position: static;
+  }
+
   .logo-img {
-    height: 72px;
+    height: 60px;
+  }
+
+  .nav-principale {
+    padding-bottom: 0.55rem;
+  }
+
+  .nav-principale a {
+    font-size: 0.9rem;
+    padding: 0.22rem 0.6rem;
   }
 }
 
@@ -144,7 +159,7 @@ a:hover {
 .nav-principale {
   max-width: 1080px;
   margin: 0 auto;
-  padding: 0.2rem 1rem 0.75rem;
+  padding: 0.2rem 1rem 0.55rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -241,7 +256,7 @@ a:hover {
 .bandeau p {
   margin: 0.3rem 0;
   max-width: 46rem;
-  color: #EDEBF2;
+  color: var(--blanc-flash);
 }
 
 .bandeau a {
@@ -312,6 +327,20 @@ a:hover {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  container-type: inline-size;
+}
+
+/* Carte étroite (mobile une colonne, grilles 2 et 3 colonnes) : l'autocollant
+   et le cartouche de source n'ont pas la place côte à côte, le cartouche
+   descend sous la rangée de l'autocollant, toujours en haut à droite. */
+@container (max-width: 400px) {
+  .carte-visuel .visuel {
+    padding-top: 6.6rem;
+  }
+
+  .carte-visuel .cartouche-source {
+    top: 3.7rem;
+  }
 }
 
 .visuel {
@@ -351,7 +380,7 @@ a.visuel:hover .visuel-titre {
   position: absolute;
   top: 0.95rem;
   right: 0.95rem;
-  background: #000000;
+  background: var(--encre-potin);
   color: var(--blanc-flash);
   font-size: 0.72rem;
   font-weight: 600;
@@ -446,6 +475,18 @@ a.visuel:hover .visuel-titre {
   font-size: clamp(1.9rem, 5.5vw, 3rem);
 }
 
+/* Petit écran : même traitement que les cartes étroites, le cartouche de
+   source descend sous la rangée de l'autocollant (sources longues). */
+@media (max-width: 480px) {
+  .article-visuel {
+    padding-top: 6.8rem;
+  }
+
+  .article-visuel .cartouche-source {
+    top: 3.7rem;
+  }
+}
+
 .article-corps {
   max-width: 46rem;
 }
@@ -459,11 +500,6 @@ a.visuel:hover .visuel-titre {
 
 .sources-article p {
   margin: 0.2rem 0;
-}
-
-.signature-article {
-  font-weight: 700;
-  margin-top: 1.4rem;
 }
 
 /* ---------- Page « Vrai ou faux ? » : le titre géant du gabarit ---------- */
