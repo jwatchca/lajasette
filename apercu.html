@@ -667,6 +667,104 @@ a.visuel:hover .visuel-titre {
   color: var(--gris-pale);
   margin-top: 0.8rem;
 }
+
+/* ---------- Photo d'article libre de droits, avec son crédit ---------- */
+
+.photo-article {
+  margin: 1.4rem 0;
+}
+
+.photo-article img {
+  display: block;
+  width: 100%;
+  max-width: 26rem;
+  height: auto;
+  border: 2px solid var(--encre-potin);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre-dure);
+}
+
+.photo-article figcaption {
+  font-size: 0.82rem;
+  color: var(--gris-doux);
+  margin-top: 0.6rem;
+}
+
+/* ---------- Page « Liens » (bio Instagram) : boutons-cartes pensés pour un téléphone ---------- */
+
+.contenu-liens {
+  max-width: 36rem;
+}
+
+.liens-bienvenue {
+  text-align: center;
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin: 0.4rem 0 1.4rem;
+}
+
+.liste-liens {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.bouton-lien {
+  display: block;
+  background: var(--blanc-flash);
+  border: 2px solid var(--encre-potin);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre-dure);
+  padding: 0.85rem 1rem;
+  text-decoration: none;
+  color: var(--encre-potin);
+}
+
+.bouton-lien:hover {
+  color: var(--encre-potin);
+}
+
+.bouton-lien .lien-section {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bleu-quebec);
+  margin-bottom: 0.2rem;
+}
+
+.bouton-lien .lien-titre {
+  display: block;
+  font-family: var(--police-titres);
+  font-size: 1.12rem;
+  line-height: 1.25;
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+}
+
+.bouton-lien.lien-accueil {
+  background: var(--bleu-quebec);
+  border-color: var(--bleu-quebec);
+  box-shadow: 5px 5px 0 var(--encre-potin);
+  text-align: center;
+}
+
+.bouton-lien.lien-accueil .lien-titre {
+  color: var(--blanc-flash);
+}
+
+.bouton-lien.lien-soumettre {
+  background: var(--rose-punch);
+  text-align: center;
+}
+
+.bouton-lien.lien-soumettre .lien-titre {
+  color: var(--blanc-flash);
+}
 </style>
 </head>
 <body>
