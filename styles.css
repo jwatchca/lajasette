@@ -258,6 +258,13 @@ a:hover {
   margin-bottom: 0.7rem;
 }
 
+/* Titres de section dans un bandeau sombre (bande mission de l'accueil) */
+.bandeau h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.8rem;
+  color: var(--blanc-flash);
+}
+
 /* Bandeau d'accueil : le titre massif de la planche, une seule ligne d'accroche */
 .hero h1 {
   font-size: clamp(2.2rem, 6vw, 3.4rem);
