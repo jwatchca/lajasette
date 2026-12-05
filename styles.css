@@ -127,7 +127,7 @@ a:hover {
 
 .logo-img {
   display: block;
-  height: 80px;
+  height: 64px;
   width: auto;
 }
 
@@ -140,7 +140,14 @@ a:hover {
   }
 
   .logo-img {
-    height: 60px;
+    height: 48px;
+  }
+
+  /* Le logo horizontal prend la largeur : l'insigne de l'en-tête cède sa
+     place sur mobile (il reste dans le bandeau, les signatures et le pied
+     de page) pour garder une seule rangée avec le bouton hamburger. */
+  .entete .insigne-fait-qc {
+    display: none;
   }
 }
 
@@ -617,6 +624,31 @@ a.visuel:hover .visuel-titre {
   margin-bottom: 0.65rem;
 }
 
+/* Photo en haut de chaque carte de l'accueil : ratio uniforme 16:9,
+   recadrage centré, crédit discret juste sous la photo. */
+.carte-photo {
+  margin: 0;
+}
+
+.carte-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Photo portrait : on recadre plus haut pour garder le visage dans le cadre. */
+.carte-photo img.photo-haut {
+  object-position: center 25%;
+}
+
+.carte-photo figcaption {
+  font-size: 0.72rem;
+  color: var(--gris-doux);
+  padding: 0.45rem 1.1rem 0;
+}
+
 .carte-corps {
   padding: 1rem 1.1rem 1.15rem;
   display: flex;
@@ -886,8 +918,9 @@ a.visuel:hover .visuel-titre {
 
 .logo-pied {
   display: block;
-  height: 88px;
+  height: 60px;
   width: auto;
+  max-width: 100%;
   margin-bottom: 1.1rem;
 }
 
