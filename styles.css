@@ -1032,3 +1032,41 @@ a.visuel:hover .visuel-titre {
 .bouton-lien.lien-soumettre .lien-titre {
   color: var(--blanc-flash);
 }
+
+/* ---------- Emplacements publicitaires (préparés, inactifs) ----------
+   Les blocs .espace-pub sont vides et masqués (attribut hidden) tant
+   qu'aucun code publicitaire n'y est installé. Le jour de l'activation
+   (compte Google AdSense créé), on retire l'attribut hidden et on ajoute
+   l'étiquette .pub-etiquette au-dessus de l'annonce. Jamais dans le corps
+   d'un article. */
+
+.espace-pub {
+  max-width: 970px;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.espace-pub[hidden] {
+  display: none;
+}
+
+.espace-pub .pub-etiquette {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--gris-doux);
+  margin-bottom: 0.35rem;
+}
+
+/* Page Liens : le titre principal reprend l'allure de l'ancienne ligne
+   de bienvenue (texte courant centré, pas un titre Anton). */
+.contenu-liens h1.liens-bienvenue {
+  font-family: var(--police-texte);
+  font-size: 1.08rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: normal;
+  line-height: 1.6;
+}
