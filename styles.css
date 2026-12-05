@@ -132,7 +132,8 @@ a:hover {
 }
 
 /* Mobile : l'en-tête ne suit plus le défilement (il occupait un tiers de
-   l'écran en position fixe) et tout se compacte. */
+   l'écran en position fixe) et tout se compacte. Les règles du menu
+   mobile sont regroupées plus bas, après les règles de base du menu. */
 @media (max-width: 640px) {
   .entete {
     position: static;
@@ -140,15 +141,6 @@ a:hover {
 
   .logo-img {
     height: 60px;
-  }
-
-  .nav-principale {
-    padding-bottom: 0.55rem;
-  }
-
-  .nav-principale a {
-    font-size: 0.9rem;
-    padding: 0.22rem 0.6rem;
   }
 }
 
@@ -197,6 +189,218 @@ a:hover {
 .nav-principale a.nav-action:hover {
   background: var(--rose-punch);
   color: var(--blanc-flash);
+}
+
+/* ---------- Menu (bouton, hamburger, panneau) ---------- */
+
+/* Bouton « Menu » (bureau) : même pilule que les liens de la navigation,
+   poussé à droite, avec une flèche qui pivote à l'ouverture. */
+.bouton-menu {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--police-texte);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--blanc-flash);
+  background: transparent;
+  border: 2px solid var(--blanc-flash);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  cursor: pointer;
+}
+
+.bouton-menu:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.bouton-menu[aria-expanded="true"] {
+  background: var(--blanc-flash);
+  color: var(--encre-potin);
+}
+
+/* La page courante est une page secondaire : le bouton porte la couleur
+   « actif » de la navigation. */
+.bouton-menu.actif {
+  background: var(--bleu-quebec);
+  border-color: var(--bleu-quebec);
+  color: var(--blanc-flash);
+}
+
+.bouton-menu-fleche {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 3px solid currentColor;
+  border-bottom: 3px solid currentColor;
+  transform: rotate(45deg);
+  margin-top: -0.25rem;
+  transition: transform 0.15s ease;
+}
+
+.bouton-menu[aria-expanded="true"] .bouton-menu-fleche {
+  transform: rotate(225deg);
+  margin-top: 0.25rem;
+}
+
+/* Bouton hamburger (mobile seulement, voir la requête média plus haut) */
+.bouton-burger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  background: transparent;
+  border: 2px solid var(--blanc-flash);
+  border-radius: 12px;
+  cursor: pointer;
+  flex: none;
+}
+
+.burger-barres {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.burger-barres span {
+  display: block;
+  width: 22px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--blanc-flash);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.bouton-burger[aria-expanded="true"] .burger-barres span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.bouton-burger[aria-expanded="true"] .burger-barres span:nth-child(2) {
+  opacity: 0;
+}
+
+.bouton-burger[aria-expanded="true"] .burger-barres span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Panneau déroulant : carte blanche à ombre dure, ancrée à droite sous
+   la navigation sur bureau ; pleine largeur dans le flux sur mobile. */
+.panneau-zone {
+  max-width: 1080px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.panneau-menu {
+  position: absolute;
+  top: 0.4rem;
+  right: 1rem;
+  width: 320px;
+  max-width: calc(100vw - 2rem);
+  background: var(--blanc-flash);
+  border: 3px solid var(--encre-potin);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre-dure);
+  padding: 0.6rem;
+  z-index: 30;
+}
+
+.panneau-menu[hidden] {
+  display: none;
+}
+
+.panneau-titre {
+  font-family: var(--police-motsymbole);
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: var(--gris-doux);
+  margin: 0.7rem 0.8rem 0.3rem;
+}
+
+.panneau-menu a.panneau-lien {
+  display: block;
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  color: var(--encre-potin);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.panneau-menu a.panneau-lien:hover {
+  background: var(--bleu-tinte);
+  color: var(--encre-potin);
+}
+
+/* Page courante dans le panneau : même pilule bleue que la navigation. */
+.panneau-menu a.panneau-lien.actif {
+  background: var(--bleu-quebec);
+  color: var(--blanc-flash);
+}
+
+/* Appel à l'action du panneau, façon autocollant (charte v2, section 7) */
+.panneau-menu a.nav-action {
+  background: var(--rose-punch);
+  color: var(--blanc-flash);
+  border: 2px solid var(--encre-potin);
+  box-shadow: 3px 3px 0 var(--encre-potin);
+  transform: rotate(-2deg);
+  text-align: center;
+  margin: 0.4rem 0;
+}
+
+.panneau-menu a.nav-action:hover {
+  background: var(--rose-punch);
+  color: var(--blanc-flash);
+}
+
+/* Bureau : le panneau ne montre que les pages secondaires ; l'accueil,
+   les sections et les titres de groupes ne servent que sur mobile. */
+@media (min-width: 641px) {
+  .panneau-menu a.panneau-accueil,
+  .panneau-menu .panneau-sections,
+  .panneau-menu .panneau-titre {
+    display: none;
+  }
+}
+
+/* Focus visible au clavier : blanc sur le fond encre, bleu sur le panneau. */
+.entete a:focus-visible,
+.entete button:focus-visible {
+  outline: 3px solid var(--blanc-flash);
+  outline-offset: 2px;
+}
+
+.panneau-menu a:focus-visible {
+  outline: 3px solid var(--bleu-quebec);
+  outline-offset: 2px;
+}
+
+/* Menu mobile : la rangée de liens laisse la place au bouton hamburger
+   et le panneau devient pleine largeur, dans le flux, sous l'en-tête.
+   Ce bloc vient après les règles de base du menu pour les remplacer. */
+@media (max-width: 640px) {
+  .nav-principale {
+    display: none;
+  }
+
+  .bouton-burger {
+    display: inline-flex;
+  }
+
+  .panneau-menu {
+    position: static;
+    width: auto;
+    max-width: none;
+    margin: 0 1rem 0.9rem;
+  }
+
+  .panneau-menu a.panneau-lien {
+    padding: 0.8rem 1rem;
+    font-size: 1.05rem;
+  }
 }
 
 /* ---------- Badge « Fait au Québec » (charte v2, section 5) ----------
