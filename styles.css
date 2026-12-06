@@ -593,6 +593,22 @@ a:hover {
   }
 }
 
+/* Petit écran (téléphone) : disposition empilée et propre dans le bloc
+   visuel des cartes. Le cartouche de source quitte le positionnement
+   absolu, prend sa propre ligne sous l'autocollant, aligné à gauche,
+   puis le titre suit. Aucun élément ne se touche. */
+@media (max-width: 640px) {
+  .carte-visuel .visuel {
+    padding-top: 3.9rem;
+  }
+
+  .carte-visuel .cartouche-source {
+    position: static;
+    display: inline-block;
+    margin: 0 0 0.9rem;
+  }
+}
+
 .visuel {
   display: block;
   position: relative;
@@ -754,15 +770,18 @@ a.visuel:hover .visuel-titre {
   font-size: clamp(1.9rem, 5.5vw, 3rem);
 }
 
-/* Petit écran : même traitement que les cartes étroites, le cartouche de
-   source descend sous la rangée de l'autocollant (sources longues). */
-@media (max-width: 480px) {
+/* Petit écran : même disposition empilée que les cartes, le cartouche de
+   source passe en statique sur sa propre ligne sous l'autocollant
+   (sources longues comprises), puis le titre suit. */
+@media (max-width: 640px) {
   .article-visuel {
-    padding-top: 6.8rem;
+    padding-top: 3.9rem;
   }
 
   .article-visuel .cartouche-source {
-    top: 3.7rem;
+    position: static;
+    display: inline-block;
+    margin: 0 0 0.9rem;
   }
 }
 
