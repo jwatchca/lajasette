@@ -567,7 +567,11 @@ a:hover {
 }
 
 .visuel {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  flex: 1 0 auto;
+  min-height: 12.5rem;
   position: relative;
   background-color: var(--encre-potin);
   background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1.6px, transparent 1.7px);
@@ -646,6 +650,14 @@ a.visuel:hover .visuel-titre {
   font-size: 0.72rem;
   color: var(--gris-doux);
   padding: 0.45rem 1.1rem 0;
+  /* Hauteur constante de 2 lignes : les crédits longs et courts
+     occupent le même espace, pour garder les banderoles égales. */
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: calc(2 * 1.35 * 0.72rem);
 }
 
 .carte-corps {
@@ -668,6 +680,16 @@ a.visuel:hover .visuel-titre {
 .carte-corps .chapo {
   margin: 0;
   font-size: 0.98rem;
+  line-height: 1.45;
+  /* Bloc de hauteur constante (4 lignes, points de suspension au-delà) :
+     avec le corps ainsi figé, la banderole (.visuel, flex) absorbe le
+     même espace dans chaque carte d'une rangée, donc toutes les
+     banderoles d'une rangée ont exactement la même hauteur. */
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: calc(4 * 1.45 * 0.98rem);
 }
 
 /* Bande de signature au bas de chaque carte (charte v2, section 9) */
