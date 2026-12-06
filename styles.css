@@ -681,6 +681,9 @@ a.visuel:hover .visuel-titre {
 .carte-photo img.photo-haut {
   object-position: center 25%;
 }
+.carte-photo img.photo-haut-15 {
+  object-position: center 15%;
+}
 
 .carte-photo figcaption {
   font-size: 0.72rem;
@@ -724,9 +727,10 @@ a.visuel:hover .visuel-titre {
 
 .bande-signature .mot-symbole {
   font-family: var(--police-motsymbole);
-  font-size: 0.78rem;
-  letter-spacing: 0.04em;
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
+  white-space: nowrap;
   color: var(--blanc-flash);
 }
 
@@ -1171,4 +1175,49 @@ a.visuel:hover .visuel-titre {
 .verdict-article.faux {
   background: var(--rouge-faux);
   color: var(--blanc-flash);
+}
+
+/* Bouton d'installation de l'application (PWA) : discret, dans le pied de page,
+   visible seulement quand l'installation est possible et pas encore faite. */
+.installer {
+  margin: 0;
+}
+
+.bouton-installer {
+  margin: 0 0 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--bleu-quebec);
+  color: var(--blanc-flash);
+  border: 2px solid var(--blanc-flash);
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  font-family: var(--police-texte);
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.45);
+}
+
+.bouton-installer[hidden] {
+  display: none;
+}
+
+.bouton-installer img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.aide-installer {
+  margin: 0.7rem auto 0;
+  max-width: 34rem;
+  font-size: 0.9rem;
+  color: var(--blanc-flash);
+}
+
+.aide-installer[hidden] {
+  display: none;
 }
