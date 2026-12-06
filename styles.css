@@ -411,7 +411,7 @@ a:hover {
 }
 
 /* ---------- Badge « Fait au Québec » (charte v2, section 5) ----------
-   Pastille Bleu Québec, fleur blanche sur bleu, texte blanc. */
+   Pilule Bleu Québec, texte blanc, sans symbole. */
 
 .insigne-fait-qc {
   display: inline-flex;
@@ -427,14 +427,6 @@ a:hover {
   border-radius: 999px;
 }
 
-.fleur-qc {
-  height: 1.3em;
-  width: 1.3em;
-  object-fit: cover;
-  border-radius: 4px;
-  margin-right: 0.45rem;
-  flex: none;
-}
 
 /* Version sur fond sombre : bordure blanche pour détacher la pastille */
 .insigne-fait-qc.inverse {
@@ -957,10 +949,6 @@ a.visuel:hover .visuel-titre {
   color: var(--blanc-flash);
 }
 
-.pied .fait-qc .fleur-qc {
-  height: 1.4em;
-  width: 1.4em;
-}
 
 .pied .mentions {
   font-size: 0.85rem;
