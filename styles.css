@@ -967,6 +967,38 @@ a.visuel:hover .visuel-titre {
   background: var(--bleu-fonce);
 }
 
+/* ---------- Page Nous joindre : formulaire à venir, grisé ---------- */
+
+.contact-courriel {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0.6rem 0;
+}
+
+.formulaire-zone {
+  position: relative;
+  max-width: 40rem;
+  margin-top: 1.8rem;
+}
+
+.formulaire-zone .formulaire {
+  max-width: none;
+}
+
+.formulaire-grise {
+  opacity: 0.45;
+  pointer-events: none;
+  user-select: none;
+}
+
+.badge-a-venir {
+  position: absolute;
+  top: -0.85rem;
+  right: 1.1rem;
+  z-index: 2;
+  font-size: 0.95rem;
+}
+
 /* ---------- Pied de page (bande de signature, charte v2, section 9) ---------- */
 
 .pied {
@@ -1284,4 +1316,12 @@ a.visuel:hover .visuel-titre {
 .hero .autocollant-potins {
   margin-top: 0.9rem;
   font-size: 0.85rem;
+}
+
+.pos-0 {
+  object-position: 50% 0;
+}
+
+.pos-15 {
+  object-position: 50% 15%;
 }
