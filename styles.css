@@ -1138,3 +1138,37 @@ a.visuel:hover .visuel-titre {
   letter-spacing: normal;
   line-height: 1.6;
 }
+
+/* Signature d'auteur des articles : discrète, sous le titre */
+.signature-article {
+  margin: 0.15rem 0 1rem;
+  font-size: 0.88rem;
+  color: var(--gris-doux);
+}
+
+/* Bandeau de verdict des articles « Vrai ou faux ? » : autocollant
+   incliné à ombre dure (charte v2), couleurs réservées aux verdicts */
+.verdict-article {
+  display: inline-block;
+  margin: 0 0 1.2rem;
+  padding: 0.5rem 1rem;
+  border: 3px solid var(--encre-potin);
+  box-shadow: 4px 4px 0 var(--encre-potin);
+  transform: rotate(-1.5deg);
+  background: var(--blanc-flash);
+  color: var(--encre-potin);
+  font-family: var(--police-motsymbole);
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.verdict-article.vrai {
+  background: var(--vert-vrai);
+  color: var(--blanc-flash);
+}
+
+.verdict-article.faux {
+  background: var(--rouge-faux);
+  color: var(--blanc-flash);
+}
