@@ -112,7 +112,7 @@ a:hover {
 .entete-int {
   max-width: 1080px;
   margin: 0 auto;
-  padding: 0.5rem 1rem 1.35rem;
+  padding: 0.5rem 1rem 0.2rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -140,19 +140,7 @@ a:hover {
   align-items: flex-start;
 }
 
-.logo-bloc .autocollant-potins {
-  position: absolute;
-  left: auto;
-  right: -2px;
-  top: calc(100% - 6px);
-  z-index: 2;
-  margin: 0;
-  font-size: 0.62rem;
-  padding: 0.2rem 0.55rem;
-  border-width: 2px;
-  border-radius: 8px;
-  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.6);
-}
+
 
 /* Autocollant rose « POTINS VÉRIFIÉS » (charte v2, section 7) : Rose
    Punch, texte blanc Archivo Black, bordure blanche, ombre dure, incliné.
@@ -1006,7 +994,7 @@ a.visuel:hover .visuel-titre {
 
 .logo-pied {
   display: block;
-  width: 205px;
+  width: 225px;
   max-width: 100%;
   height: auto;
 }
@@ -1017,7 +1005,7 @@ a.visuel:hover .visuel-titre {
 
 @media (max-width: 640px) {
   .logo-pied {
-    width: 185px;
+    width: 205px;
   }
 }
 
@@ -1291,4 +1279,9 @@ a.visuel:hover .visuel-titre {
 
 .aide-installer[hidden] {
   display: none;
+}
+
+.hero .autocollant-potins {
+  margin-top: 0.9rem;
+  font-size: 0.85rem;
 }
