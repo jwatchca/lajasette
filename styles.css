@@ -131,6 +131,13 @@ a:hover {
   width: auto;
 }
 
+/* Bloc logo mobile (icône seule + nom en texte HTML) : masqué sur bureau,
+   où le logo horizontal en image a la place qu'il faut. Il prend le relais
+   dans la requête média mobile plus bas. */
+.logo-mobile {
+  display: none;
+}
+
 /* Mobile : l'en-tête ne suit plus le défilement (il occupait un tiers de
    l'écran en position fixe) et tout se compacte. Les règles du menu
    mobile sont regroupées plus bas, après les règles de base du menu. */
@@ -139,13 +146,51 @@ a:hover {
     position: static;
   }
 
+  /* Sur mobile, le logo horizontal en image devient illisible (icône
+     minuscule, texte empilé) : on le remplace par l'icône seule, à bonne
+     taille, et le nom en vrai texte HTML sur deux lignes. */
   .logo-img {
+    display: none;
+  }
+
+  .logo-mobile {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .logo-icone {
+    display: block;
+    width: 48px;
     height: 48px;
   }
 
-  /* Le logo horizontal prend la largeur : l'insigne de l'en-tête cède sa
-     place sur mobile (il reste dans le bandeau, les signatures et le pied
-     de page) pour garder une seule rangée avec le bouton hamburger. */
+  .logo-nom {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.05;
+  }
+
+  .logo-nom-1 {
+    font-family: var(--police-titres);
+    font-size: 1.5rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--blanc-flash);
+  }
+
+  .logo-nom-2 {
+    font-family: var(--police-motsymbole);
+    font-size: 0.72rem;
+    letter-spacing: 0.34em;
+    text-transform: uppercase;
+    color: var(--gris-pale);
+    margin-top: 0.18rem;
+  }
+
+  /* L'insigne de l'en-tête cède sa place sur mobile (il reste dans le
+     bandeau, les signatures et le pied de page) pour garder une seule
+     rangée avec le bouton hamburger. */
   .entete .insigne-fait-qc {
     display: none;
   }
@@ -393,8 +438,10 @@ a:hover {
     display: none;
   }
 
+  /* Le bouton hamburger reste collé à droite de l'en-tête. */
   .bouton-burger {
     display: inline-flex;
+    margin-left: auto;
   }
 
   .panneau-menu {
