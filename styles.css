@@ -7,7 +7,7 @@
 
 :root {
   /* Palette officielle de la charte v2 */
-  --encre-potin: #121016;   /* fonds sombres, texte principal, cartouches de source, bande de signature */
+  --encre-potin: #121016;   /* fonds sombres, texte principal, bande de signature */
   --blanc-flash: #FFFFFF;   /* fonds clairs, texte sur couleur, bordures d'autocollants */
   --bleu-quebec: #003DA5;   /* couleur de marque : badge Fait au Québec, filets, liens, verdict pas confirmé */
   --rose-punch: #FF2E7E;    /* accent autocollant seulement : franchises, appels à l'action */
@@ -112,7 +112,7 @@ a:hover {
 .entete-int {
   max-width: 1080px;
   margin: 0 auto;
-  padding: 0.5rem 1rem 0.2rem;
+  padding: 0.5rem 1rem 1.35rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -131,11 +131,46 @@ a:hover {
   width: auto;
 }
 
-/* Bloc logo mobile (icône seule + nom en texte HTML) : masqué sur bureau,
-   où le logo horizontal en image a la place qu'il faut. Il prend le relais
-   dans la requête média mobile plus bas. */
-.logo-mobile {
-  display: none;
+/* Bloc logo de l'en-tête : le logo horizontal officiel, le même à toutes
+   les largeurs, avec l'autocollant « POTINS VÉRIFIÉS » juste dessous. */
+.logo-bloc {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.logo-bloc .autocollant-potins {
+  position: absolute;
+  left: auto;
+  right: -2px;
+  top: calc(100% - 6px);
+  z-index: 2;
+  margin: 0;
+  font-size: 0.62rem;
+  padding: 0.2rem 0.55rem;
+  border-width: 2px;
+  border-radius: 8px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.6);
+}
+
+/* Autocollant rose « POTINS VÉRIFIÉS » (charte v2, section 7) : Rose
+   Punch, texte blanc Archivo Black, bordure blanche, ombre dure, incliné.
+   Utilisé dans l'en-tête, sous le logo, et dans le pied de page. */
+.autocollant-potins {
+  display: inline-block;
+  background: var(--rose-punch);
+  color: var(--blanc-flash);
+  font-family: var(--police-motsymbole);
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.32rem 0.7rem;
+  border: 3px solid var(--blanc-flash);
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.6);
+  transform: rotate(-3deg);
+  white-space: nowrap;
 }
 
 /* Mobile : l'en-tête ne suit plus le défilement (il occupait un tiers de
@@ -146,46 +181,9 @@ a:hover {
     position: static;
   }
 
-  /* Sur mobile, le logo horizontal en image devient illisible (icône
-     minuscule, texte empilé) : on le remplace par l'icône seule, à bonne
-     taille, et le nom en vrai texte HTML sur deux lignes. */
+  /* Le même logo horizontal qu'en bureau, un peu plus petit. */
   .logo-img {
-    display: none;
-  }
-
-  .logo-mobile {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.65rem;
-  }
-
-  .logo-icone {
-    display: block;
-    width: 48px;
-    height: 48px;
-  }
-
-  .logo-nom {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.05;
-  }
-
-  .logo-nom-1 {
-    font-family: var(--police-titres);
-    font-size: 1.5rem;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-    color: var(--blanc-flash);
-  }
-
-  .logo-nom-2 {
-    font-family: var(--police-motsymbole);
-    font-size: 0.72rem;
-    letter-spacing: 0.34em;
-    text-transform: uppercase;
-    color: var(--gris-pale);
-    margin-top: 0.18rem;
+    height: 50px;
   }
 
   /* L'insigne de l'en-tête cède sa place sur mobile (il reste dans le
@@ -564,10 +562,10 @@ a:hover {
 }
 
 /* ---------- Cartes façon gabarit « Nouvelle du jour » (charte v2, section 10) ----------
-   Bloc visuel plein cadre en haut de la carte : fond Encre Potin quand il n'y a
-   pas de photo, autocollant de franchise incliné en haut à gauche, cartouche de
-   source en haut à droite, titre Anton blanc massif au bas du bloc, puis le
-   chapô, et la bande de signature de la marque au bas de la carte. */
+   Photo en haut de la carte avec sa ligne de crédit (photo et sources),
+   bloc visuel plein cadre : fond Encre Potin, autocollant de franchise
+   incliné en haut à gauche, titre Anton blanc massif au bas du bloc, puis
+   le chapô, et la bande de signature de la marque au bas de la carte. */
 
 .carte-visuel {
   background: var(--blanc-flash);
@@ -578,35 +576,6 @@ a:hover {
   display: flex;
   flex-direction: column;
   container-type: inline-size;
-}
-
-/* Carte étroite (mobile une colonne, grilles 2 et 3 colonnes) : l'autocollant
-   et le cartouche de source n'ont pas la place côte à côte, le cartouche
-   descend sous la rangée de l'autocollant, toujours en haut à droite. */
-@container (max-width: 400px) {
-  .carte-visuel .visuel {
-    padding-top: 6.6rem;
-  }
-
-  .carte-visuel .cartouche-source {
-    top: 3.7rem;
-  }
-}
-
-/* Petit écran (téléphone) : disposition empilée et propre dans le bloc
-   visuel des cartes. Le cartouche de source quitte le positionnement
-   absolu, prend sa propre ligne sous l'autocollant, aligné à gauche,
-   puis le titre suit. Aucun élément ne se touche. */
-@media (max-width: 640px) {
-  .carte-visuel .visuel {
-    padding-top: 3.9rem;
-  }
-
-  .carte-visuel .cartouche-source {
-    position: static;
-    display: inline-block;
-    margin: 0 0 0.9rem;
-  }
 }
 
 .visuel {
@@ -639,22 +608,6 @@ a.visuel:hover .visuel-titre {
   border-radius: 10px;
   box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.6);
   transform: rotate(-4deg);
-}
-
-/* Cartouche de source (charte v2, section 6) : pilule noire, texte blanc, en haut à droite */
-.cartouche-source {
-  position: absolute;
-  top: 0.95rem;
-  right: 0.95rem;
-  background: var(--encre-potin);
-  color: var(--blanc-flash);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  padding: 0.35rem 0.7rem;
-  border: 2px solid rgba(255, 255, 255, 0.45);
-  border-radius: 999px;
 }
 
 .visuel-titre {
@@ -770,18 +723,11 @@ a.visuel:hover .visuel-titre {
   font-size: clamp(1.9rem, 5.5vw, 3rem);
 }
 
-/* Petit écran : même disposition empilée que les cartes, le cartouche de
-   source passe en statique sur sa propre ligne sous l'autocollant
-   (sources longues comprises), puis le titre suit. */
+/* Petit écran : le bloc visuel de l'en-tête d'article se compacte un peu,
+   l'autocollant garde sa rangée, puis le titre suit. */
 @media (max-width: 640px) {
   .article-visuel {
     padding-top: 3.9rem;
-  }
-
-  .article-visuel .cartouche-source {
-    position: static;
-    display: inline-block;
-    margin: 0 0 0.9rem;
   }
 }
 
@@ -851,6 +797,76 @@ a.visuel:hover .visuel-titre {
   margin: 0.2rem 0 1rem;
   color: var(--gris-doux);
   max-width: 46rem;
+}
+
+/* Titres de section sur mobile : un coussin latéral pour qu'aucun titre
+   ne touche le bord de l'écran (le « À » d'« À la une du village » se
+   faisait rogner à 390 px). */
+@media (max-width: 640px) {
+  .section-categorie > h2 {
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+  }
+}
+
+/* Bloc « À lire aussi » en fin d'article : deux mini-cartes liées
+   (photo, titre), à la place de l'ancien lien nu de retour de section. */
+.a-lire-aussi {
+  margin: 1.8rem 0 0.4rem;
+}
+
+.a-lire-aussi h2 {
+  font-size: 1.3rem;
+  margin: 0 0 0.8rem;
+}
+
+.mini-cartes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+@media (min-width: 640px) {
+  .mini-cartes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.mini-carte {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: var(--blanc-flash);
+  border: 2px solid var(--encre-potin);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre-dure);
+  padding: 0.55rem;
+  text-decoration: none;
+  color: var(--encre-potin);
+}
+
+.mini-carte:hover {
+  color: var(--encre-potin);
+}
+
+.mini-carte img {
+  width: 104px;
+  flex: none;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.mini-carte-titre {
+  font-family: var(--police-titres);
+  font-size: 0.98rem;
+  line-height: 1.2;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+}
+
+.mini-carte:hover .mini-carte-titre {
+  text-decoration: underline;
 }
 
 /* ---------- Pages de texte ---------- */
@@ -978,12 +994,31 @@ a.visuel:hover .visuel-titre {
   padding: 1.8rem 1rem 1.4rem;
 }
 
+/* Rangée du haut du pied : le logo officiel, nettement plus grand
+   qu'avant, avec l'autocollant rose à côté. */
+.pied-logo-ligne {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.4rem;
+  margin-bottom: 1.1rem;
+}
+
 .logo-pied {
   display: block;
-  height: 60px;
-  width: auto;
+  width: 205px;
   max-width: 100%;
-  margin-bottom: 1.1rem;
+  height: auto;
+}
+
+.pied-logo-ligne .autocollant-potins {
+  font-size: 0.8rem;
+}
+
+@media (max-width: 640px) {
+  .logo-pied {
+    width: 185px;
+  }
 }
 
 .pied .promesse-pied {
@@ -993,21 +1028,38 @@ a.visuel:hover .visuel-titre {
   max-width: 44rem;
 }
 
-.pied nav {
+/* Liens du pied en deux colonnes intitulées */
+.pied-colonnes {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem 1.2rem;
-  margin: 1rem 0;
+  gap: 1.2rem 3.5rem;
+  margin: 1.1rem 0 1.3rem;
 }
 
-.pied nav a {
+.pied-colonne {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.pied-titre {
+  font-family: var(--police-motsymbole);
+  font-size: 0.82rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--blanc-flash);
+  margin: 0 0 0.35rem;
+}
+
+.pied-colonne a {
   color: var(--blanc-flash);
   opacity: 0.85;
   text-decoration: none;
   font-size: 0.95rem;
 }
 
-.pied nav a:hover {
+.pied-colonne a:hover {
   opacity: 1;
   text-decoration: underline;
 }
