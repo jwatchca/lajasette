@@ -879,6 +879,26 @@ a.visuel:hover .visuel-titre {
   text-decoration: underline;
 }
 
+.mini-carte-textes {
+  display: flex;
+  flex-direction: column;
+}
+
+.mini-carte-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gris-doux);
+  margin-top: 0.25rem;
+}
+
+.bouton-lien .lien-date {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--gris-doux);
+  margin-top: 0.25rem;
+}
+
 /* ---------- Pages de texte ---------- */
 
 .texte-long {
@@ -909,6 +929,32 @@ a.visuel:hover .visuel-titre {
   font-weight: 700;
   font-size: 1.12rem;
   margin: 1.2rem 0;
+}
+
+/* Citations dans les articles : même visuel que la promesse, avec source.
+   Une citation = des mots exacts, vérifiés, jamais une paraphrase. */
+.citation {
+  background: var(--blanc-flash);
+  border: 2px solid var(--encre-potin);
+  border-left: 8px solid var(--bleu-quebec);
+  border-radius: 0 var(--rayon) var(--rayon) 0;
+  box-shadow: var(--ombre-dure);
+  padding: 1rem 1.2rem;
+  margin: 1.2rem 0;
+}
+
+.citation p {
+  font-weight: 700;
+  font-size: 1.12rem;
+  margin: 0;
+}
+
+.citation .citation-source {
+  display: block;
+  margin-top: 0.6rem;
+  font-weight: 400;
+  font-size: 0.9rem;
+  color: var(--gris-doux);
 }
 
 .encadre {
