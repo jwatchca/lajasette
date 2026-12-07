@@ -88,8 +88,14 @@
 <main class="contenu contenu-liens">
   <h1 class="liens-bienvenue">Bienvenue au village ! Voici nos dernières jasettes.</h1>
 
-  <!-- Mise à jour : un article égale un bloc <li> dans la liste ci-dessous.
-       Copier un bloc, puis changer le href, la section et le titre. -->
+  <!-- Mise à jour : cette page ne garde que les articles du MOIS COURANT
+       (décision de Philippe, 2026-12-07). Un article publié égale un bloc
+       <li> ajouté en tête de la liste du mois ci-dessous : copier un bloc,
+       puis changer le href, la section et le titre. Le 1er de chaque mois,
+       les liens du mois terminé déménagent dans liens-archives-AAAA-MM.html
+       et le lien de cette archive s'ajoute au bloc « Archives » ci-dessous. -->
+  <section class="section-categorie">
+    <h2>Décembre 2026</h2>
   <ul class="liste-liens">
     <li>
       <a class="bouton-lien" href="charlotte-cardin-midnight-mon-amour-film.html">
@@ -351,6 +357,26 @@
         <span class="lien-date">26 novembre 2026</span>
       </a>
     </li>
+  </ul>
+  </section>
+
+  <!-- Bloc « Archives » : un bloc <li> par mois archivé, le plus récent
+       d'abord, sur le modèle :
+       <li>
+         <a class="bouton-lien" href="liens-archives-AAAA-MM.html">
+           <span class="lien-titre">Mois AAAA</span>
+         </a>
+       </li>
+       Le bloc reste masqué (attribut hidden) tant qu'aucun mois n'est
+       archivé ; retirer l'attribut hidden dès la première archive
+       (1er janvier 2027 : Décembre 2026 devient liens-archives-2026-12.html). -->
+  <section class="section-categorie bloc-archives" hidden>
+    <h2>Archives</h2>
+    <ul class="liste-liens">
+    </ul>
+  </section>
+
+  <ul class="liste-liens">
     <li>
       <a class="bouton-lien lien-accueil" href="index.html">
         <span class="lien-titre">Accueil du site</span>
@@ -361,7 +387,7 @@
         <span class="lien-titre">Soumettre une jasette</span>
       </a>
     </li>
-    </ul>
+  </ul>
 </main>
 
 <footer class="pied">
