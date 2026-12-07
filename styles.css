@@ -1347,3 +1347,34 @@ a.visuel:hover .visuel-titre {
 .pos-15 {
   object-position: 50% 15%;
 }
+
+/* Bloc citation en exergue (style demandé par Philippe, 2026-12-07) */
+.citation-exergue {
+  position: relative;
+  background: #ffffff;
+  border: 3px solid #121016;
+  border-radius: 20px;
+  box-shadow: 8px 8px 0 #121016;
+  padding: 22px 26px 22px 46px;
+  margin: 30px 0;
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.35;
+  color: #121016;
+}
+.citation-exergue::before {
+  content: "";
+  position: absolute;
+  left: 17px;
+  top: 16px;
+  bottom: 16px;
+  width: 8px;
+  border-radius: 4px;
+  background: #003DA5;
+}
+.citation-exergue .attribution {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
