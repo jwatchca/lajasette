@@ -1459,3 +1459,5 @@ a.mini-carte[href="chanteurs-masques-noel.html"] img { object-position: 50% 15%;
 a.mini-carte[href="double-montreal-canadiens-victoire.html"] img { object-position: 50% 15%; }
 a.mini-carte[href="coeur-a-ses-raisons-episode-special.html"] img { object-position: 50% 15%; }
 a.mini-carte[href="vrai-ou-faux-od-panama-parents.html"] img { object-position: center; }
+.carte-visuel:has(> a.visuel[href="big-brother-gagnants.html"]) .carte-photo img { object-position: center 25%; }
+.carte-visuel:has(> a.visuel[href="chanteurs-masques-noel.html"]) .carte-photo img { object-position: center 25%; }
