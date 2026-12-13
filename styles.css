@@ -1463,27 +1463,27 @@ a.mini-carte[href="vrai-ou-faux-od-panama-parents.html"] img { object-position: 
 .carte-visuel:has(> a.visuel[href="chanteurs-masques-noel.html"]) .carte-photo img { object-position: center 25%; }
 
 /* Cadrage des captures de Philippe, 2026-12-12 */
-.carte-visuel:has(> a.visuel[href="billy-emilie-pas-un-couple.html"]) .carte-photo img, a.mini-carte[href="billy-emilie-pas-un-couple.html"] img { object-position: 50% 25%; }
+.carte-visuel:has(> a.visuel[href="billy-emilie-pas-un-couple.html"]) .carte-photo img, a.mini-carte[href="billy-emilie-pas-un-couple.html"] img { object-position: 50% 55%; }
 .carte-visuel:has(> a.visuel[href="canadiens-anaheim-defaite-prolongation-sennecke.html"]) .carte-photo img, a.mini-carte[href="canadiens-anaheim-defaite-prolongation-sennecke.html"] img { object-position: 50% 20%; }
 .carte-visuel:has(> a.visuel[href="canadiens-eurovision-avant-talk.html"]) .carte-photo img, a.mini-carte[href="canadiens-eurovision-avant-talk.html"] img { object-position: 50% 10%; }
 .carte-visuel:has(> a.visuel[href="camille-felton-bac-enseignement-belle-mere.html"]) .carte-photo img, a.mini-carte[href="camille-felton-bac-enseignement-belle-mere.html"] img { object-position: 50% 15%; }
 .carte-visuel:has(> a.visuel[href="celine-dion-troisieme-soiree-hyde-park.html"]) .carte-photo img, a.mini-carte[href="celine-dion-troisieme-soiree-hyde-park.html"] img { object-position: 50% 20%; }
 .carte-visuel:has(> a.visuel[href="cocotte-finalslam-netflix.html"]) .carte-photo img, a.mini-carte[href="cocotte-finalslam-netflix.html"] img { object-position: 50% 15%; }
-.carte-visuel:has(> a.visuel[href="faux-potins-ia-pier-luc-funk.html"]) .carte-photo img, a.mini-carte[href="faux-potins-ia-pier-luc-funk.html"] img { object-position: 50% 15%; }
+.carte-visuel:has(> a.visuel[href="faux-potins-ia-pier-luc-funk.html"]) .carte-photo img, a.mini-carte[href="faux-potins-ia-pier-luc-funk.html"] img { object-position: 50% 40%; }
 .carte-visuel:has(> a.visuel[href="france-castel-spectacle-solo.html"]) .carte-photo img, a.mini-carte[href="france-castel-spectacle-solo.html"] img { object-position: 50% 15%; }
-.carte-visuel:has(> a.visuel[href="fred-robichaud-big-brother.html"]) .carte-photo img, a.mini-carte[href="fred-robichaud-big-brother.html"] img { object-position: 50% 20%; }
-.carte-visuel:has(> a.visuel[href="fred-robichaud-separation.html"]) .carte-photo img, a.mini-carte[href="fred-robichaud-separation.html"] img { object-position: 50% 10%; }
-.carte-visuel:has(> a.visuel[href="janette-bertrand-101-ans-amour-jeunes-et-la-vieille.html"]) .carte-photo img, a.mini-carte[href="janette-bertrand-101-ans-amour-jeunes-et-la-vieille.html"] img { object-position: 50% 15%; }
+.carte-visuel:has(> a.visuel[href="fred-robichaud-big-brother.html"]) .carte-photo img, a.mini-carte[href="fred-robichaud-big-brother.html"] img { object-position: 50% 30%; }
+.carte-visuel:has(> a.visuel[href="fred-robichaud-separation.html"]) .carte-photo img, a.mini-carte[href="fred-robichaud-separation.html"] img { object-position: 50% 25%; }
+.carte-visuel:has(> a.visuel[href="janette-bertrand-101-ans-amour-jeunes-et-la-vieille.html"]) .carte-photo img, a.mini-carte[href="janette-bertrand-101-ans-amour-jeunes-et-la-vieille.html"] img { object-position: 50% 55%; }
 .carte-visuel:has(> a.visuel[href="jessika-denommee-fiancailles.html"]) .carte-photo img, a.mini-carte[href="jessika-denommee-fiancailles.html"] img { object-position: 50% 40%; }
-.carte-visuel:has(> a.visuel[href="manuel-tadros-zenith.html"]) .carte-photo img, a.mini-carte[href="manuel-tadros-zenith.html"] img { object-position: 50% 40%; }
-.carte-visuel:has(> a.visuel[href="marie-elaine-thibert-minuit-chretiens-pale-hockey.html"]) .carte-photo img, a.mini-carte[href="marie-elaine-thibert-minuit-chretiens-pale-hockey.html"] img { object-position: 50% 25%; }
+.carte-visuel:has(> a.visuel[href="manuel-tadros-zenith.html"]) .carte-photo img, a.mini-carte[href="manuel-tadros-zenith.html"] img { object-position: 50% 50%; }
+.carte-visuel:has(> a.visuel[href="marie-elaine-thibert-minuit-chretiens-pale-hockey.html"]) .carte-photo img, a.mini-carte[href="marie-elaine-thibert-minuit-chretiens-pale-hockey.html"] img { object-position: 50% 35%; }
 .carte-visuel:has(> a.visuel[href="martin-matte-colis-vole.html"]) .carte-photo img, a.mini-carte[href="martin-matte-colis-vole.html"] img { object-position: 50% 50%; }
 .carte-visuel:has(> a.visuel[href="megan-brouillard-personnalite-pop-annee-chiendent.html"]) .carte-photo img, a.mini-carte[href="megan-brouillard-personnalite-pop-annee-chiendent.html"] img { object-position: 50% 30%; }
 .carte-visuel:has(> a.visuel[href="netflix-malbaie-premiere-serie-quebecoise.html"]) .carte-photo img, a.mini-carte[href="netflix-malbaie-premiere-serie-quebecoise.html"] img { object-position: 50% 15%; }
 .carte-visuel:has(> a.visuel[href="roi-est-nul-deuxieme-emission-karine-millaire.html"]) .carte-photo img, a.mini-carte[href="roi-est-nul-deuxieme-emission-karine-millaire.html"] img { object-position: 50% 25%; }
-.carte-visuel:has(> a.visuel[href="sexe-oral-300e-episode-nouveau-decor.html"]) .carte-photo img, a.mini-carte[href="sexe-oral-300e-episode-nouveau-decor.html"] img { object-position: 50% 20%; }
-.carte-visuel:has(> a.visuel[href="teammadame-saison-3-ohdio.html"]) .carte-photo img, a.mini-carte[href="teammadame-saison-3-ohdio.html"] img { object-position: 50% 20%; }
-.carte-visuel:has(> a.visuel[href="vrai-ou-faux-cindy-mathis-reconciliation.html"]) .carte-photo img, a.mini-carte[href="vrai-ou-faux-cindy-mathis-reconciliation.html"] img { object-position: 50% 35%; }
+.carte-visuel:has(> a.visuel[href="sexe-oral-300e-episode-nouveau-decor.html"]) .carte-photo img, a.mini-carte[href="sexe-oral-300e-episode-nouveau-decor.html"] img { object-position: 50% 30%; }
+.carte-visuel:has(> a.visuel[href="teammadame-saison-3-ohdio.html"]) .carte-photo img, a.mini-carte[href="teammadame-saison-3-ohdio.html"] img { object-position: 50% 30%; }
+.carte-visuel:has(> a.visuel[href="vrai-ou-faux-cindy-mathis-reconciliation.html"]) .carte-photo img, a.mini-carte[href="vrai-ou-faux-cindy-mathis-reconciliation.html"] img { object-position: 50% 45%; }
 .carte-visuel:has(> a.visuel[href="chatelaine-zenith-cinquieme-saison.html"]) .carte-photo img, a.mini-carte[href="chatelaine-zenith-cinquieme-saison.html"] img { object-position: 50% 25%; }
 .carte-visuel:has(> a.visuel[href="fred-pellerin-dimanche-tout-le-monde-en-parle-relache.html"]) .carte-photo img, a.mini-carte[href="fred-pellerin-dimanche-tout-le-monde-en-parle-relache.html"] img { object-position: 50% 85%; }
 .carte-visuel:has(> a.visuel[href="grand-concert-francophonie-ce-soir-garou-sardou.html"]) .carte-photo img, a.mini-carte[href="grand-concert-francophonie-ce-soir-garou-sardou.html"] img { object-position: 50% 65%; }
