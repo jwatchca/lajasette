@@ -1488,3 +1488,7 @@ a.mini-carte[href="vrai-ou-faux-od-panama-parents.html"] img { object-position: 
 .carte-visuel:has(> a.visuel[href="fred-pellerin-dimanche-tout-le-monde-en-parle-relache.html"]) .carte-photo img, a.mini-carte[href="fred-pellerin-dimanche-tout-le-monde-en-parle-relache.html"] img { object-position: 50% 85%; }
 .carte-visuel:has(> a.visuel[href="grand-concert-francophonie-ce-soir-garou-sardou.html"]) .carte-photo img, a.mini-carte[href="grand-concert-francophonie-ce-soir-garou-sardou.html"] img { object-position: 50% 65%; }
 .carte-visuel:has(> a.visuel[href="grease-premiere-espace-st-denis-lagace-bouvette.html"]) .carte-photo img, a.mini-carte[href="grease-premiere-espace-st-denis-lagace-bouvette.html"] img { object-position: 50% 40%; }
+
+/* Cadrage corrigé le 2026-12-16, signalement de Philippe : visages entiers. */
+.carte-visuel:has(> a.visuel[href="denis-villeneuve-dune-troisieme-partie-premiere-montreal.html"]) .carte-photo img, a.mini-carte[href="denis-villeneuve-dune-troisieme-partie-premiere-montreal.html"] img { object-position: 50% 14%; }
+.carte-visuel:has(> a.visuel[href="victoire-montreal-boston-ce-soir-desbiens-parfaite.html"]) .carte-photo img, a.mini-carte[href="victoire-montreal-boston-ce-soir-desbiens-parfaite.html"] img { object-position: 50% 5%; }
