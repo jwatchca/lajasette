@@ -1,0 +1,36 @@
+name: Images de partage
+
+on:
+  push:
+    paths:
+      - "articles.json"
+      - "img/**"
+      - "outils/generer-partage.py"
+      - ".github/workflows/partage.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: images-de-partage
+  cancel-in-progress: false
+
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Générer les images de partage
+        run: python3 outils/generer-partage.py
+      - name: Commettre si quelque chose a changé
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add partage
+          if git diff --cached --quiet; then
+            echo "Rien à commettre, les images de partage sont à jour."
+          else
+            git commit -m "Images de partage générées depuis le registre"
+            git push
+          fi
