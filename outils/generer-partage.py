@@ -51,8 +51,14 @@ def main():
             with open(destination, "wb") as f:
                 f.write(octets)
             ecrits += 1
-    print("Partage : %d articles au registre, %d images écrites ou mises à jour."
-          % (len(registre), ecrits))
+    attendus = {a[:-len(".html")] + ".jpg" for a in registre}
+    retires = 0
+    for nom in os.listdir("partage"):
+        if nom.endswith(".jpg") and nom not in attendus:
+            os.remove(os.path.join("partage", nom))
+            retires += 1
+    print("Partage : %d articles au registre, %d images écrites ou mises à jour, %d orphelines retirées."
+          % (len(registre), ecrits, retires))
     if erreurs:
         for e in erreurs:
             print("ERREUR", e)
