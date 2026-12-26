@@ -2,7 +2,7 @@
    Pages HTML : réseau d'abord, pour ne jamais servir une vieille version
    des nouvelles. Images : petit cache. Le reste passe par le réseau. */
 const CACHE = 'lajasette-v1';
-const CACHE_IMAGES = 'lajasette-images-v1';
+const CACHE_IMAGES = 'lajasette-images-v2';
 
 self.addEventListener('install', function () {
   self.skipWaiting();
