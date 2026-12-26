@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 13 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 13 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Mathilde et Jacob ont à peine annoncé leur séparation que les téléspectateurs vont les revoir ensemble à l’écran. Dès demain, lundi 14 décembre, Crave dépose les premiers épisodes de la troisième saison d’<em>OD Tentations au soleil</em>, tournée au Panamá avec Maripier Morin à l’animation. Rébecca, William, Mathilde et Jacob, quatre visages de la dernière saison d’<em>Occupation Double</em>, font partie de la nouvelle cohorte.</p>
 
@@ -116,6 +121,11 @@
         <p><strong>Sources :</strong> Bell Média, communiqué du 9 décembre 2026 (dès le 14 décembre sur Crave, Maripier Morin, quinze célibataires au Panamá, 25 000 $, Rébecca, William, Mathilde et Jacob, autres visages connus, Corey, Karina et Myriane, huit épisodes à raison de deux par semaine) ; Showbizz.net, décembre 2026 (deux premiers épisodes le 14 décembre, salutations et 5 000 points pour un baiser).</p>
         <p><a href="https://www.bellmedia.ca/fr/salle-de-presse/presse/od-tentations-au-soleil-le-mercure-grimpe-dun-cran-au-panama-a-partir-du-14-decembre-sur-crave/">Le communiqué de Bell Média</a> · <a href="https://showbizz.net/tele/od-tentations-au-soleil-la-glace-est-rapidement-brisee-et-la-fete-peut-commencer">L’article de Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -279,5 +289,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

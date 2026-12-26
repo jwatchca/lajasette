@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 8 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 8 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Lundi soir, Martin Matte attendait un colis. Il a été déposé devant sa porte à 20 h 15. Deux minutes plus tard, à 20 h 17, il n’y était plus. L’humoriste a raconté la mésaventure sur Facebook, avec la vidéo de sa caméra de surveillance en prime.</p>
 
@@ -123,6 +128,11 @@
         <p><strong>Sources :</strong> Monde de Stars, « Martin Matte vit une situation fâcheuse qui devient un véritable fléau », 8 décembre 2026 (heures de livraison et de vol, vidéo de surveillance, réactions, visionnements) ; Le Sac de chips, « Martin Matte s’est fait voler un colis moins de deux minutes après sa livraison », 8 décembre 2026 (citation de Martin Matte, contenu du colis non précisé) ; Dernière Heure QC, « Martin Matte annonce avoir été victime d’un vol », 7 décembre 2026.</p>
         <p><a href="https://www.mondedestars.com/nouvelles/martin-matte-vit-une-situation-facheuse-qui-devient-un-veritable-fleau">Lire l’article de Monde de Stars</a> · <a href="https://www.lesacdechips.com/2026/12/08/martin-matte-sest-fait-voler-un-colis-moins-de-deux-minutes-apres-sa-livraison">Lire l’article du Sac de chips</a> · <a href="https://www.derniereheureqc.com/divertissement/vedette/martin-matte-annonce-avoir-ete-victime-d-un-vol">Lire l’article de Dernière Heure QC</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -287,5 +297,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 17 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 17 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>La muraille a fini par céder. Mercredi soir à Boston, la Victoire de Montréal a subi sa première défaite de la saison, 3 à 2 contre le Fleet, devant une salle comble de 6 010 personnes.</p>
 
@@ -116,6 +121,11 @@
         <p><strong>Sources :</strong> LPHF, « La Victoire subit un premier revers cette saison à Boston », 16 décembre 2026 (défaite de 3 à 2, Giaquinto après 29 secondes, Winn première à déjouer Desbiens, séquence de 133 minutes 48 secondes, Tapani, Newhook à 7 minutes 7 secondes, 40 arrêts, salle comble de 6 010 personnes) ; RDS, « Le Fleet perce la muraille de Desbiens et de la Victoire », 16 décembre 2026 (prochain match dimanche au Minnesota à 14 h à RDS2).</p>
         <p><a href="https://www.thepwhl.com/fr/nouvelles/2026/december/16/la-victoire-subit-un-premier-revers-cette-saison-a-boston">Le compte rendu de la LPHF</a> · <a href="https://www.rds.ca:443/hockey/lphf/article/newhook-perce-la-muraille-de-desbiens-et-de-la-victoire/">Le match raconté par RDS</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -279,5 +289,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

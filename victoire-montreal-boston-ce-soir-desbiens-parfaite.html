@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 16 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 16 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>La Victoire de Montréal n’a toujours pas donné un seul but cette saison, et elle joue à Boston ce soir. Le match contre le Fleet est présenté dès 19 h à RDS et sur le RDS.ca, et les championnes en titre de la Coupe Walter visent une troisième victoire en autant de matchs.</p>
 
@@ -114,6 +119,11 @@
         <p><strong>Sources :</strong> RDS, « RDS dès 19 h : la Victoire à Boston pour demeurer parfaite », 16 décembre 2026 (match de ce soir 19 h à RDS, aucun but alloué, Desbiens 129 min 49 s, blanchissages contre Hamilton et San Jose, fiche et gardienne de Boston, match de dimanche au Minnesota) ; LPHF, « La Victoire de Montréal s’entend avec l’attaquante québécoise Jessymaude Drapeau », 15 décembre 2026 (signature, 22 buts et 17 passes à Concordia, Rivière-du-Loup, Kaitlin Willoughby sur la liste des blessées à long terme, match de mercredi 19 h à l’Agganis Arena) ; LPHF, résumé du 12 décembre 2026 (victoire de 4 à 0 contre San Jose, 10 172 partisans à la Place Bell).</p>
         <p><a href="https://www.rds.ca/hockey/lphf/article/rds-des-19-h-la-victoire-a-boston-pour-demeurer-parfaite/">L’avant-match de RDS</a> · <a href="https://www.thepwhl.com/fr/equipes/victoire-de-montreal/nouvelles/2026/december/15/LA-VICTOIRE-DE-MONTREAL-SENTEND-AVEC-LATTAQUANTE-QUEBECOISE-JESSYMAUDE-DRAPEAU">L’annonce de la LPHF</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -277,5 +287,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

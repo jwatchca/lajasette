@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Musique · 23 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 23 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Charlotte Cardin va finir l'année sur une des plus belles scènes de Paris. Le jeudi 31 décembre à 21 h 10, elle chantera au Théâtre du Châtelet dans <em>La musique sur son 31</em>, la soirée des Grands Prix Sacem 2026 présentée sur M6, en France.</p>
             <figure class="photo-article">
         <img src="img/charlotte-cardin-montreux-2026-5.svg" alt="Charlotte Cardin en spectacle, micro à la main, au Montreux Jazz Festival en juillet 2026">
@@ -110,6 +115,11 @@
         <p><strong>Sources :</strong> Communiqué de presse de M6, repris par Carson Prod, producteur de la soirée, le 12 décembre 2026 (jeudi 31 décembre à 21 h 10 sur M6, Théâtre du Châtelet, 175 ans de la Sacem, Élodie Frégé et Olivier Minne à l'animation, Aya Nakamura, Bigflo et Oli, Helena, Miki, Charlotte Cardin et disiz sur scène, Elton John prix spécial Sacem) ; Coulisses TV, décembre 2026 (mêmes informations).</p>
         <p><a href="https://www.carson-groupe.com/la-musique-sur-son-31-24-heures-pour-transformer-le-chatelet/">Le communiqué de M6 chez Carson Prod</a> · <a href="https://www.coulisses-tv.fr/index.php/divertissements/item/57904-olivier-minne-et-élodie-frégé-aux-commandes-de-la-musique-sur-son-31-sur-m6-pour-clôturer-l-année">La soirée sur Coulisses TV</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -273,5 +283,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

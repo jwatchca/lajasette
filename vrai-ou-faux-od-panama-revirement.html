@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 8 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 8 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p class="verdict-article faux">Verdict : trompeur</p>
 
       <p>« ON VIENT DE L'APPRENDRE Énorme revirement de situation concernant Mathieu et Alexandrie d'OD Panamá... détails en commentaire plus bas. » Le message est apparu ce matin sur la page Facebook L'informateur. Le mot « revirement » promet un coup de théâtre, un changement tout frais dans la vie des deux finalistes d'Occupation Double Panamá. On a suivi le lien, lu l'article au complet, puis remonté le fil de leurs déclarations. Il ne s'est rien passé de nouveau. Le revirement n'existe que dans le titre du post.</p>
@@ -131,6 +136,11 @@
         <p><strong>Sources :</strong> Balado « Ça reste entre nous », animé par Rémi Desgagné, extrait publié sur Facebook le 6 décembre 2026 (les déclarations d'Alexandrie) ; HollywoodPQ, « L'Heure de vérité d'OD Panamá en 9 moments forts », 29 novembre 2026 (le récit de la confrontation) ; Showbizz.net, entrevue d'Alexandrie au 5@7 OD (la citation) ; ConneriesQc, article du 7 décembre 2026, 10 h 01 (le premier récit de l'extrait du balado) ; Dernière Heure QC, « Énorme revirement de situation concernant Mathieu et Alexandrie d'OD Panamá », 8 décembre 2026, 8 h 32 (l'article repris, qui cite ConneriesQc) ; L'informateur, publication Facebook du 8 décembre 2026 (le post vérifié).</p>
         <p><a href="https://www.derniereheureqc.com/divertissement/vedette/enorme-revirement-de-situation-concernant-mathieu-et-alexandrie-d-od-panama">Lire l'article de Dernière Heure QC</a> · <a href="https://tribunetendance.com/revelation-choc-dune-candidate-dod-panama-alexandrie-aurait-prevu-de-quitter-mathieu-apres-lheure-de-verite/">Lire le récit de Tribune Tendance sur l'Heure de vérité</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -295,5 +305,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

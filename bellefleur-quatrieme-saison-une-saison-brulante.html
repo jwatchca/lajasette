@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 8 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 8 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Dimanche soir, Sarah-Maude Beauchesne était à <em>Tout le monde en parle</em> pour parler de sa nouvelle série, <em>Une saison brûlante</em>. À la fin de l'entrevue, Guy A. Lepage a gardé la meilleure nouvelle pour la fin. <em>Bellefleur</em>, la série de Noovo et Crave, reviendra pour une quatrième saison.</p>
 
       <figure class="photo-article">
@@ -123,6 +128,11 @@
         <p><strong>Sources :</strong> Showbizz.net, « Une quatrième saison confirmée pour Bellefleur », 8 décembre 2026 (annonce de Guy A. Lepage, fin de la saison 3, citation de Sarah-Maude Beauchesne) ; Noovo Moi, « Une saison brûlante : La nouvelle série de Sarah-Maude Beauchesne promet de faire monter la température! », 7 décembre 2026 (intrigue, distribution, thèmes, diffusion) ; Monde de Stars, « C'est cette semaine que débarque la nouvelle série très attendue de Crave », 7 décembre 2026 (été 2033, agression de Joséphine, titres des deux premiers épisodes, production) ; 7 Jours, « Sarah-Jeanne Labrosse : Un nouveau rôle au cinéma », 8 octobre 2026 (tournage de la saison 4 prévu à l'hiver) ; SCENE 49, « Sarah-Maude Beauchesne: I Kill the Bear, Fourchette &amp; Bellefleur », 19 novembre 2026 (création de Bellefleur avec Nicola Morel, saison 3 dès le 2 juillet 2026).</p>
         <p><a href="https://showbizz.net/tele/guy-a-lepage-annonce-ce-que-les-fans-de-bellefleur-esperaient-tant">Lire l'article de Showbizz.net</a> · <a href="https://www.noovomoi.ca/en-vedette/spectacles-tapis-rouges/article/une-saison-brulante-la-nouvelle-serie-de-sarah-maude-beauchesne-promet-de-faire-monter-la-temperature/">Lire l'article de Noovo Moi</a> · <a href="https://www.mondedestars.com/tele/cest-cette-semaine-que-debarque-la-nouvelle-serie-tres-attendue-de-crave">Lire l'article de Monde de Stars</a> · <a href="https://www.7jours.ca/2026/10/08/sarah-jeanne-labrosse-nous-parle-de-son-tout-nouveau-role-au-cinema">Lire l'article de 7 Jours</a> · <a href="https://www.scene49.ca/entertainment/sarah-maude-beauchesne-i-kill-the-bear">Lire l'article de SCENE 49</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -287,5 +297,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

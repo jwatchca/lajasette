@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Vrai ou faux ? · 25 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 25 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p class="verdict-article faux"><strong>Verdict : faux.</strong> Le Canadien n'a annoncé aucune prolongation de contrat pour Chris Kreider la veille de Noël.</p>
       <p>Des sites d'agrégation ont publié jeudi soir une « signature surprise ». Selon eux, le Canadien aurait prolongé Kreider pour une saison, en 2026-2027, sans dévoiler de montant. Le problème saute aux yeux quand on lit la date. La saison 2026-2027, c'est celle qui se joue présentement.</p>
             <figure class="photo-article">
@@ -111,6 +116,11 @@
         <p><strong>Sources :</strong> Marqueur.com, « Le Canadien annonce la signature surprise d'un vétéran attaquant », 24 décembre 2026 (prolongation d'une saison pour 2026-2027 annoncée jeudi soir, aucun montant, chronique rédigée avec l'aide de l'intelligence artificielle) ; Canadiens de Montréal sur NHL.com, « One-year contract for Chris Kreider », 12 septembre 2026 (contrat d'un an pour 2026-2027) ; liste des mouvements des Canadiens sur NHL.com consultée le 25 décembre (aucune prolongation en décembre) ; RDS, 23 décembre 2026 (retour après 18 matchs, une passe, trois buts et sept aides en 20 matchs).</p>
         <p><a href="https://www.nhl.com/canadiens/news/one-year-contract-for-chris-kreider-sept-12-2026">Le vrai contrat sur NHL.com</a> · <a href="https://www.rds.ca/hockey/canadiens/article/un-bon-retour-pour-kreider-qui-aurait-bien-pris-le-point-supplementaire/">Le retour de Kreider sur RDS</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -274,5 +284,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

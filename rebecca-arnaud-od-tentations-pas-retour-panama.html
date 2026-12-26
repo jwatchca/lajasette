@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 19 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 19 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Depuis le début d’<em>OD Tentations au soleil</em> sur Crave, la même question revenait dans les messages de Rébecca. Pourquoi n’est-elle pas retournée au Panama après le tremblement de terre qui a interrompu le tournage ? Elle a fini par répondre, et Arnaud aussi, chacun de son bord.</p>
 
@@ -121,6 +126,11 @@
         <p><strong>Sources :</strong> Noovo Moi, « Voici pourquoi Rébecca d’OD Tentations a quitté l’aventure après le séisme », 18 décembre 2026 (enchaînement OD Panamá, maison des exclus et Tentations, retour au Québec, anniversaire, citation sur le temps de revoir son monde, deux premiers épisodes sur Crave, nouveaux épisodes les lundis depuis le 14 décembre) ; Monde de Stars, « Rébecca d’OD Tentations explique pourquoi elle n’est pas retournée au Panama après le séisme », 18 décembre 2026 (séisme de magnitude 7,8 le 9 octobre, Arnaud prévenu cinq jours avant, 70 à 80 clients à déplacer, intérêt sincère pour Rébecca sans relation à l’extérieur).</p>
         <p><a href="https://www.noovomoi.ca/en-vedette/actualites-potins/article/voici-pourquoi-rebecca-dod-tentations-a-quitte-laventure-apres-le-seisme/">Les explications de Rébecca sur Noovo Moi</a> · <a href="https://www.mondedestars.com/nouvelles/rebecca-dod-tentations-explique-pourquoi-elle-nest-pas-retournee-au-panama-apres-le-seisme">Le récit complet sur Monde de Stars</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -284,5 +294,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

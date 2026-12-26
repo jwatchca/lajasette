@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Vrai ou faux ? · 7 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 7 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p class="verdict-article faux">Verdict : trompeur</p>
 
       <p>« MAJEUR | Deux vedettes adorées au Québec annoncent leur séparation amoureuse... détails en commentaire. » C'est le message publié lundi matin par la page Facebook L'informateur. Aucun nom dans le titre. Une photo de deux mains posées sur une table, qui ne montre pas le couple. Et le détail, comme toujours chez cette page, se trouve dans un commentaire. On a vérifié. La séparation est vraie. L'emballage, lui, est trompeur.</p>
@@ -129,6 +134,11 @@
         <p><strong>Sources :</strong> 7 Jours, « Claude Legault et Gaële se séparent après plus de 10 ans d'amour », 3 décembre 2026 (entrevue de Patrick Delisle-Crevier, confirmation du comédien, citations) ; Noovo Moi, « Après 10 ans, Claude Legault annonce sa séparation avec la chanteuse Gaëlle », 3 décembre 2026 ; Monde de Stars, « Séparation amoureuse pour Claude Legault après plus de 10 ans de vie commune », 3 décembre 2026 ; Dernière Heure QC, « Séparation amoureuse pour Claude Legault et sa conjointe très connue », 3 décembre 2026 (la nouvelle publiée avec les noms, quatre jours avant le post) ; Tribune Tendance, « Claude Legault confirme sa séparation d'avec Gaële après plus de 10 ans d'amour », 3 décembre 2026.</p>
         <p><a href="https://www.7jours.ca/2026/12/03/claude-legault-et-gaele-se-separent-apres-plus-de-10-ans-damour">Lire l'article de 7 Jours</a> · <a href="https://www.noovomoi.ca/en-vedette/actualites-potins/article/apres-10-ans-claude-legault-annonce-sa-separation-avec-la-chanteuse-gaelle/">Lire l'article de Noovo Moi</a> · <a href="https://www.derniereheureqc.com/divertissement/vedette/separation-amoureuse-pour-claude-legault-et-sa-conjointe-tres-connue">Lire l'article de Dernière Heure QC du 3 décembre</a> · <a href="https://www.mondedestars.com/nouvelles/separation-amoureuse-pour-claude-legault-apres-plus-de-10-ans-de-vie-commune">Lire l'article de Monde de Stars</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -293,5 +303,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 15 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 15 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Cocottee entre dans la maison. La créatrice de contenu est la troisième célébrité annoncée pour la 7e saison de <em>Big Brother Célébrités</em>, après Ève Landry et Frédérick Robichaud.</p>
 
@@ -121,6 +126,11 @@
         <p><strong>Sources :</strong> Noovo Moi, 15 décembre 2026 (Cocottee troisième célébrité annoncée après Ève Landry et Frédérick Robichaud, annonce en direct sur Twitch cet après-midi, visite de la maison avec Gab Gagnon et Farley, animatrice de L’usine de peurs cet automne sur Crave, joueurs du public pour la première fois, 7e saison dès le dimanche 10 janvier à 18 h 30 sur Noovo et Crave, du dimanche au jeudi). Showbizz.net, 15 décembre 2026 (citation de la production, débuts à la télé avec L’usine de peurs, visite de la maison lundi). HollywoodPQ, 15 décembre 2026 (troisième participante dévoilée, saison dès le 10 janvier à 18 h 30 sur Noovo et Crave).</p>
         <p><a href="https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/une-celebre-creatrice-de-contenu-annonce-sa-participation-a-big-brother/">La nouvelle chez Noovo Moi</a> · <a href="https://showbizz.net/tele/cette-creatrice-de-contenu-et-animatrice-debarque-a-big-brother-celebrites">La nouvelle chez Showbizz.net</a> · <a href="https://hollywoodpq.com/big-brother-celebrites-devoile-une-nouvelle-participante/">La nouvelle chez HollywoodPQ</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -284,5 +294,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

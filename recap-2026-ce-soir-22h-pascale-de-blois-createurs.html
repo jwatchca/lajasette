@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Créateurs · 22 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 22 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>La revue de fin d’année change de mains ce soir. <em>Récap 2026</em>, imaginée, écrite et interprétée par des créateurs de contenu, est présentée à 22 h sur TV5+, YouTube, TikTok et TV5 Unis. Aux commandes, Pascale de Blois, Oussama Fares, Marie-Anne Farley et Dom Babin, entourés de plusieurs de leurs amis.</p>
 
@@ -119,6 +124,11 @@
         <p><strong>Sources :</strong> TV5, communiqué « TV5 dévoile Récap 2026 », 10 novembre 2026, repris par Arts et culture (Pascale de Blois, Oussama Fares, Marie-Anne Farley et Dom Babin, première revue de fin d’année de créateurs de contenu, 22 décembre à 22 h sur TV5+, YouTube, TikTok et TV5 Unis, rediffusion le 1er janvier à 1 h, production Pamplemousse Média en collaboration avec l’ACRÉA, citation de Jérôme Hellio) ; TV5, page du direct Récap 2026 sur YouTube, consultée le 22 décembre 2026 (en direct le 22 décembre à 22 h, heure de l’Est, simultanément sur TV5+).</p>
         <p><a href="https://artsetculture.ca/tv5-devoile-recap-2026/">Le communiqué de TV5</a> · <a href="https://www.youtube.com/watch?v=-c6MxwU9X3E">Le direct de TV5 sur YouTube</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 10 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 10 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Ce soir au Centre Bell, les Canadiens reçoivent les Ducks d’Anaheim à 19 h, et les 8 000 premiers partisans repartiront avec une figurine de Phillip Danault. C’est la première des quatre soirées <em>bobblehead</em> de la saison. Les portes ouvrent à 17 h 30 pour la plupart des sections, alors ça vaut la peine d’arriver tôt si la figurine vous fait de l’œil.</p>
 
@@ -116,6 +121,11 @@
         <p><strong>Sources :</strong> Canadiens de Montréal, « ANA@MTL : What you need to know », 10 décembre 2026 (soirée Phillip Danault, 8 000 figurines, ouverture des portes) ; RDS, « Avant-match dès 18 h 15 : la fin, enfin, de la disette? », 10 décembre 2026 (19 h, une victoire en neuf matchs, disette de Caufield, Gauthier, Fowler, Matheson et Demidov).</p>
         <p><a href="https://www.nhl.com/canadiens/news/ana-mtl-what-you-need-to-know-dec-10-2026">Le guide du match des Canadiens</a> · <a href="https://www.rds.ca/hockey/canadiens/article/avant-match-des-18-h-15-la-fin-enfin-de-la-disette/">L’avant-match de RDS</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -279,5 +289,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

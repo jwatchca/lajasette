@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 20 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 20 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Ça faisait presque 15 ans que les Canadiens n’avaient pas gagné au Minnesota. Samedi soir, Dylan Larkin a réglé ça après 36 secondes de prolongation. Victoire de 4 à 3 contre le Wild, au Grand Casino Arena, et une première là-bas depuis le 20 mars 2011.</p>
 
@@ -121,6 +126,11 @@
         <p><strong>Sources :</strong> LNH.com, « Les Canadiens se sauvent avec la victoire au Minnesota », 20 décembre 2026 (Larkin après 36 secondes de prolongation, septième but et cinquième en six matchs, Caufield et Suzuki un but et une passe chacun, première victoire au Minnesota depuis le 20 mars 2011, Fowler 42 arrêts, Kaprizov deux buts, citation de Martin St-Louis) ; Canadiens de Montréal, « MTL@MIN : Résumé du match », 20 décembre 2026 (trois victoires en quatre matchs, Hutson premier défenseur de l’histoire des Canadiens à 90 points en une année civile, troisième match de 40 arrêts et plus pour Fowler).</p>
         <p><a href="https://www.nhl.com/fr/news/resume-canadiens-wild-19-decembre-2026">Le résumé du match sur LNH.com</a> · <a href="https://www.nhl.com/fr/canadiens/news/mtl-min-resume-du-match-19-dec-2026">Le résumé des Canadiens</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -284,5 +294,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

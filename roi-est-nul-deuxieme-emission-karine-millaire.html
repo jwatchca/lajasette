@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Radio et balados · 9 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 9 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Dimanche soir, Le Ministère à Montréal accueillait l'enregistrement de la deuxième émission du <em>Roi est NuL</em>, devant public. Le sujet de la soirée, les droits ancestraux et contemporains des peuples autochtones, avec comme invitée Karine Millaire, membre de la nation Wendate et professeure de droit constitutionnel à l'Université de Montréal.</p>
 
@@ -114,6 +119,11 @@
         <p><strong>Sources :</strong> YouTube, « Le Roi est NuL, l’intégrale du 6 décembre 2026 avec Karine Millaire » (source primaire, sujet, invitée, animatrices et animateurs) ; Somo, page de l’événement « Devant public : enregistrement de l’émission #2 », 6 décembre 2026 (lieu, horaire, formule mensuelle).</p>
         <p><a href="https://www.youtube.com/watch?v=-YrwE3B_heM">Voir l’intégrale sur YouTube</a> · <a href="https://somo.social/e/devant-public-enregistrement-de-lemission-2-2026-12-06">La page de l’événement</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -278,5 +288,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

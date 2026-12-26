@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 14 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 14 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>La maison a changé de visage, et les médias ont pu la visiter ce lundi. <em>Big Brother Célébrités</em> prépare sa septième saison dans des décors tout neufs, au look rétrofuturiste, couleurs vives et décorations somptueuses à l’appui. Le producteur David Gauthier guidait la visite, et il avait une autre nouvelle dans sa poche. La même maison servira aussi au retour de <em>Big Brother Canada</em>, tourné après la saison québécoise.</p>
 
@@ -121,6 +126,11 @@
         <p><strong>Sources :</strong> Showbizz.net, « Visitez en primeur la nouvelle maison de Big Brother Célébrités », 14 décembre 2026 (visite des médias lundi, look rétrofuturiste, salle des challenges doublée, confessionnal au deuxième étage, maison partagée avec Big Brother Canada, citation de David Gauthier, Ève Landry et Fred Robichaud déjà annoncés, autre dévoilement cette semaine, retour le dimanche 10 janvier à 18 h 30 sur Noovo et Crave) ; Noovo Moi, « Big Brother Célébrités a un nouveau divan et vous l’avez peut-être déjà vu », décembre 2026 (divan venu de Big Brother Canada, premier épisode de deux heures, galas le dimanche et quotidiennes du lundi au jeudi à 18 h 30) ; Noovo Moi, « Voici tout ce qu’il faut savoir sur les joueurs du public de Big Brother Célébrités », décembre 2026 (près de 1 300 candidatures, aucun recrutement direct).</p>
         <p><a href="https://showbizz.net/tele/photos-visitez-en-primeur-la-nouvelle-maison-de-big-brother-celebrites">La visite de Showbizz.net</a> · <a href="https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/voici-tout-ce-quil-faut-savoir-sur-les-joueurs-du-public-de-big-brother-celebrites/">Les joueurs du public selon Noovo Moi</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -284,5 +294,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

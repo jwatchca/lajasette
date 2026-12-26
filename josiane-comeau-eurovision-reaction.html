@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Musique · 6 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Josiane Comeau n’a pas attendu pour réagir. Au lendemain de l’annonce de la victoire de TALK au scrutin Le Choix du Canada, la chanteuse acadienne a publié une vidéo sur ses réseaux sociaux pour annoncer elle-même la nouvelle à ses abonnés : ce n’est pas elle qui représentera le Canada à l’Eurovision 2027.</p>
 
       <p>Déçue, oui, mais de bonne humeur. « C’est pas moi qui a été retenue pour représenter le Canada à l’Eurovision l’année prochaine. Puis honnêtement, je vous annonce ça avec tellement de paix dans mon coeur, puis beaucoup de gratitude pour tout ce qui s’est passé. »</p>
@@ -119,6 +124,11 @@
         <p><strong>Sources :</strong> Showbizz.net, « Josiane Comeau réagit à sa défaite à l’Eurovision », 6 décembre 2026 (sa vidéo publiée sur ses réseaux sociaux, citée dans l’article) ; CBC/Radio-Canada, annonce officielle du 4 décembre 2026 (résultat du vote, près de 600 000 votes).</p>
         <p><a href="https://showbizz.net/tele/eurovision-josiane-reagit-a-la-victoire-de-talk-pour-representer-le-canada">Lire l’article de Showbizz.net</a> · <a href="eurovision-talk.html">Notre article sur la victoire de TALK</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -285,5 +295,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

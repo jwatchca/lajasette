@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Vrai ou faux ? · 5 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Vous les voyez passer chaque jour : des titres qui promettent une révélation et qui, une fois l'article ouvert, ne livrent presque rien. Le piège à clics n'est pas un accident, c'est une recette. La bonne nouvelle : elle se reconnaît en 30 secondes, une fois qu'on connaît ses ingrédients. Voici ceux qu'on croise le plus souvent, avec des exemples tirés de dossiers qu'on a vérifiés nous-mêmes.</p>
 
       <p><strong>1. Le nom caché.</strong> « CET artiste représentera le Canada », « ce projet » qu'une vedette s'apprêterait à quitter, « un gros nom » qui serait sur le marché : quand le titre refuse de nommer la personne, c'est rarement pour protéger une source. C'est parce que le nom, c'est le produit, et qu'on vous le fait payer d'un clic. Un média sûr de son histoire met le nom dans le titre, comme on l'a fait pour <a href="eurovision-talk.html">l'annonce de TALK à l'Eurovision</a>.</p>
@@ -123,6 +128,11 @@
         <p><a href="vrai-ou-faux-dobson-echange.html">Le dossier de la rumeur Noah Dobson</a></p>
         <p><a href="faux-potins-ia-pier-luc-funk.html">Le dossier des faux potins sur Pier-Luc Funk</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -289,5 +299,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

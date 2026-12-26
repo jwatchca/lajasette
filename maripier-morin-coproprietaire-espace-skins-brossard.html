@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 17 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 17 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Maripier Morin ajoute une entreprise à son horaire déjà bien rempli. L’animatrice a annoncé jeudi qu’elle devenait copropriétaire de l’Espace SKINS de Brossard, avec Ève Hudon. La succursale, située dans le Quartier Dix30, ouvrira ses portes le 4 janvier 2027.</p>
 
@@ -119,6 +124,11 @@
         <p><strong>Sources :</strong> 7 Jours, « Après MOX, Maripier Morin se lance dans une nouvelle aventure en affaires », 17 décembre 2026 (publication conjointe avec l’entreprise, copropriété avec Ève Hudon, succursale du Quartier Dix30 ouverte le 4 janvier 2027, cliente fidèle, MOX cofondée) ; HollywoodPQ, « Grosse nouveauté dans la vie de Maripier Morin », 17 décembre 2026 (annonce sur Instagram, passion pour la peau depuis son acné adulte, services de la clinique, ouverture le 4 janvier).</p>
         <p><a href="https://www.7jours.ca/2026/12/17/apres-mox-maripier-morin-se-lance-dans-une-nouvelle-aventure-en-affaires">L’annonce racontée par 7 Jours</a> · <a href="https://hollywoodpq.com/grosse-nouveaute-dans-la-vie-de-maripier-morin/">La nouvelle sur HollywoodPQ</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 20 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 20 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>La Victoire de Montréal s’est réveillée trop tard dimanche après-midi à Saint Paul. Le Frost du Minnesota a marqué trois fois en première période et a tenu bon pour gagner 5 à 3 au Grand Casino Arena. C’est un deuxième revers d’affilée pour Montréal.</p>
 
@@ -118,6 +123,11 @@
         <p><strong>Sources :</strong> LPHF, « La Victoire s’incline 5-3 face au Frost », 20 décembre 2026 (match du dimanche après-midi au Grand Casino Arena, buts de Nieminen, Maltais et Roque en avantage numérique, premier but et premier point de Maltais en quatre matchs avec Montréal, disette de 16 matchs terminée, but de Cogan sur déviation du patin à 6:07 de la troisième, Rooney 22 arrêts sur 25, Desbiens 24 arrêts sur 29 et cinq buts accordés pour la première fois en 66 matchs de saison régulière, fin de la série de six gains de Montréal contre le Frost) ; RDS, « La Victoire se réveille trop tard au Minnesota », 20 décembre 2026 (trois buts encaissés en première période, deuxième revers d’affilée, trois buts en avantage numérique) ; TVA Sports, « La Victoire se réveille trop tard et s’incline », 20 décembre 2026 (premier but de Maltais avec la Victoire, prochain match samedi après-midi contre la Charge d’Ottawa). Wikipédia a servi seulement à retrouver la photo libre d’Emma Maltais.</p>
         <p><a href="https://www.thepwhl.com/fr/nouvelles/2026/december/20/la-victoire-s-incline-5-3-face-au-frost">Le résumé de la LPHF</a> · <a href="https://www.rds.ca/hockey/lphf/article/la-victoire-se-reveille-trop-tard-au-minnesota/">Le résumé de RDS</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -281,5 +291,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

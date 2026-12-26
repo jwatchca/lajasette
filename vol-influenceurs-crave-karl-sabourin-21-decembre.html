@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Créateurs · 21 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 21 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Le fameux vol vers Cancún a maintenant sa série documentaire. <em>Le vol des influenceurs</em> est déposé aujourd’hui sur Crave, en trois épisodes de 60 minutes. Karl Sabourin, ancien candidat d’<em>Occupation Double Afrique du Sud</em> et proche de l’organisation du voyage, fait partie des gens qui reviennent sur ce qui s’est passé.</p>
 
@@ -116,6 +121,11 @@
         <p><strong>Sources :</strong> Bell Média, « Les Ostrogoths se confient en exclusivité dans Le vol des influenceurs dès le 21 décembre sur Crave », 14 décembre 2026 (série documentaire de trois épisodes de 60 minutes, réalisée par Simon Sachel, produite par Attraction en collaboration avec Bell Média, trois parties déposées le 21 décembre, version originale anglaise sous-titrée en français, vol nolisé Sunwing vers Cancún en décembre 2021, témoignages exclusifs et images inédites) ; Showbizz.net, « Le vol des influenceurs, tout ce que vous ne vouliez pas nécessairement savoir », 21 décembre 2026 (Karl Sabourin ancien candidat d’Occupation Double Afrique du Sud et proche de l’organisation, Vanessa étudiante en pilotage dont des images de vapotage ont circulé, voyage associé à James William Awad, haine reçue et excuses rapportées).</p>
         <p><a href="https://www.bellmedia.ca/fr/salle-de-presse/presse/les-ostrogoths-se-confient-en-exclusivite-dans-le-vol-des-influenceurs-des-le-21-decembre-sur-crave/">Le communiqué de Bell Média</a> · <a href="https://showbizz.net/tele/le-vol-des-influenceurs-tout-ce-que-vous-ne-vouliez-pas-necessairement-savoir">Les impressions de Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -279,5 +289,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

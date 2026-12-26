@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 7 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 7 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Les artisans du <em>Bye Bye</em> gardent habituellement leurs secrets jusqu'au 31 décembre. Katherine Levac, elle, n'a pas pu se retenir. Dimanche soir, à <em>Tout le monde en parle</em>, l'humoriste a laissé échapper que Stéphane Rousseau incarnera le premier ministre Paul St-Pierre Plamondon dans le <em>Bye Bye 2026</em>. Le premier ministre lui-même était invité à l'émission le même soir.</p>
 
       <figure class="photo-article">
@@ -118,6 +123,11 @@
         <p><strong>Sources :</strong> Tribune Tendance, « Katherine Levac dévoile un secret du Bye Bye 2026 à Tout le monde en parle », 7 décembre 2026 (la révélation, la distribution, la 51e édition) ; ComedieGeek, « Katherine Levac laisse échapper un secret du Bye Bye à Tout le monde en parle », 7 décembre 2026 (la ressemblance, ICI TOU.TV) ; Vedette Québec, « Les invités de TLMEP sont dévoilés et deux noms retiennent l'attention », 4 décembre 2026 (la liste des invités du 6 décembre) ; Noovo Moi, « Tout le monde en parle : Découvrez les invités du 6 décembre! », 5 décembre 2026 (la liste des invités, dernière avant les Fêtes).</p>
         <p><a href="https://tribunetendance.com/katherine-levac-devoile-un-secret-du-bye-bye-2026-a-tout-le-monde-en-parle/">Lire l'article de Tribune Tendance</a> · <a href="https://comediegeek.com/2026/12/07/bye-bye-2026-stephane-rousseau-paul-st-pierre-plamondon-katherine-levac-tlmep/">Lire l'article de ComedieGeek</a> · <a href="https://vedettequebec.com/2026/12/04/invites-tlmep-sont-devoiles-deux-noms-retiennent-attention/">Lire l'article de Vedette Québec</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

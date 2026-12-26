@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 14 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 14 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Connor McDavid débarque au Centre Bell ce soir, et il n’arrive pas les mains vides. Les Oilers d’Edmonton ont gagné leurs sept derniers matchs, dont un gain de 1 à 0 en prolongation samedi à Ottawa. Une huitième victoire de suite est en jeu à Montréal, dès 19 h 30, pour le dernier match de leur voyage de cinq rencontres.</p>
 
@@ -116,6 +121,11 @@
         <p><strong>Sources :</strong> RDS, « Le train McDavid et les Oilers arrivent à Montréal », 14 décembre 2026 (sept victoires de suite pour Edmonton, huitième en jeu, McDavid blanchi pour la dernière fois le 19 novembre, 1000e match d’Ekholm, Levi et son deuxième blanchissage, Fowler possible, Demidov absent, fiches des deux clubs) ; LNH, « NHL On Tap », 14 décembre 2026 (match à 19 h 30 au Centre Bell sur TVA Sports, McDavid 74 points et Draisaitl 59 points en 35 matchs, premier et deuxième pointeurs de la LNH, victoire des Canadiens samedi contre Columbus).</p>
         <p><a href="https://www.rds.ca/hockey/canadiens/article/le-train-mcdavid-et-les-oilers-arrivent-a-montreal/">L’article de RDS</a> · <a href="https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-14-2026">Le résumé de la LNH</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -279,5 +289,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

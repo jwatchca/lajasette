@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 23 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 23 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Mathieu Lacombe retrouve le petit écran, mais de l'autre côté de la clôture. L'ancien ministre caquiste de la Culture et des Communications devient commentateur politique à LCN dès le 11 janvier, a annoncé Groupe TVA mardi. Il commentera l'actualité politique les matins de semaine à 8 h 30 au <em>Québec matin</em>, et participera aussi à <em>La Joute</em> et au <em>Bilan</em>.</p>
             <figure class="photo-article">
         <img src="img/mathieu-lacombe-2024-commons.svg" alt="Mathieu Lacombe souriant, en veston bleu marine, devant un micro">
@@ -110,6 +115,11 @@
         <p><strong>Sources :</strong> Groupe TVA, communiqué envoyé aux médias le mardi 22 décembre 2026, rapporté par Monde de Stars (commentateur politique à LCN dès le 11 janvier, <em>Québec matin</em> à 8 h 30 les matins de semaine, <em>La Joute</em>, <em>Le Bilan</em>, chef d'antenne à TVA Gatineau-Ottawa de 2014 à 2018, député de Papineau, ministre de la Famille puis de la Culture, pas de troisième mandat annoncé en juin, exclusion de la CAQ en octobre, vice-président de TACT annoncé le 18 décembre) ; Showbizz.net, 22 décembre 2026 (huit ans au gouvernement, retour au bercail).</p>
         <p><a href="https://www.mondedestars.com/nouvelles/mathieu-lacombe-fait-un-grand-retour-a-la-television-apres-avoir-quitte-la-vie-politique">L'annonce sur Monde de Stars</a> · <a href="https://showbizz.net/tele/lancien-ministre-de-la-caq-mathieu-lacombe-decroche-un-poste-a-la-television">Le retour sur Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -273,5 +283,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

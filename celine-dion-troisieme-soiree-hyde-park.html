@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Musique · 8 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 8 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Céline Dion ne fera pas deux soirs à Londres l'été prochain, mais trois. Lundi 7 décembre, son site officiel a annoncé l'ajout d'un troisième spectacle au festival BST Hyde Park, le dimanche 4 juillet 2027. Elle devient du même coup la première artiste à être tête d'affiche trois soirs la même année dans l'histoire du festival.</p>
 
       <p>La nouvelle date s'ajoute aux deux spectacles annoncés le 4 décembre, le jeudi 8 et le vendredi 9 juillet 2027. Les trois soirs sont présentés comme des spectacles exclusifs au Royaume-Uni, et ils marquent son retour au festival huit ans après sa dernière présence, en 2019. La demande a été telle pour les deux premiers soirs que les organisateurs ont ouvert un dimanche de plus.</p>
@@ -120,6 +125,11 @@
         <p><a href="https://www.celinedion.com/news/new-show-announced-due-to-phenomenal-demand/">Lire le communiqué sur le site officiel de Céline Dion (en anglais)</a></p>
         <p><a href="https://www.nme.com/news/music/celine-dion-adds-show-first-ever-artist-headline-three-nights-bst-hyde-park-3978018">Lire l'article de NME (en anglais)</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -285,5 +295,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

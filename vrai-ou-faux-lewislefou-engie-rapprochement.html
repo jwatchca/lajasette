@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 9 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 9 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p class="verdict-article faux">Verdict : trompeur</p>
 
@@ -132,6 +137,11 @@
         <p><strong>Sources :</strong> ConneriesQc, « Billy d’Occupation Double brise le silence et veut organiser une date avec Engie et LewisLeFou », 7 décembre 2026 (vidéo, citations de Billy et de Lewis) ; Dernière Heure QC, « Rapprochement totalement inattendu entre LewisLeFou et une candidate d’OD Panamá », 8 décembre 2026 (le post et l’article vérifiés, source ConneriesQc citée) ; vidéo publiée par LewisLeFou sur Instagram, 6 décembre 2026 (source primaire de l’échange).</p>
         <p><a href="https://www.conneriesqc.com/2026/12/07/billy-doccupation-double-brise-le-silence-et-veut-organiser-une-date-avec-engie-et-lewislefou/">Lire l’article de ConneriesQc</a> · <a href="https://www.derniereheureqc.com/divertissement/vedette/rapprochement-totalement-inattendu-entre-lewislefou-et-une-candidate-d-od-panama">Lire l’article de Dernière Heure QC</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -296,5 +306,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

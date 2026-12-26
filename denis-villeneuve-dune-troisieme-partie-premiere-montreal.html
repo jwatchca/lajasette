@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 16 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 16 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Montréal a eu droit à son tapis doré mardi soir. Le Cinéma Banque Scotia accueillait la première canadienne de <em>Dune : Troisième partie</em>, en présence de Denis Villeneuve et de sa conjointe, la productrice Tanya Lapointe, deux jours avant la sortie du film en salle.</p>
 
@@ -119,6 +124,11 @@
         <p><strong>Sources :</strong> Noovo Moi, « Tapis doré, vedettes et retrouvailles familiales : Denis Villeneuve brille à la première de Dune : Troisième partie à Montréal », 16 décembre 2026 (première canadienne mardi soir au Cinéma Banque Scotia, plus de 1 000 invités, quatre salles dont l’IMAX 70 mm, famille Villeneuve présente, sortie vendredi) ; Noovo Moi, « Voici ce que Denis Villeneuve a dit en posant avec sa femme et sa fille sur le tapis doré de Dune », 16 décembre 2026 (citation rapportée par la photographe Karine Paradis) ; Showbizz.net, « Une première effervescente pour Dune : Troisième partie à Montréal », 16 décembre 2026 (première mardi soir, sortie le 18 décembre).</p>
         <p><a href="https://www.noovomoi.ca/en-vedette/spectacles-tapis-rouges/article/tapis-dore-vedettes-et-retrouvailles-familiales-denis-villeneuve-brille-a-la-premiere-de-dune-troisieme-partie-a-montreal/">Le tapis doré raconté par Noovo Moi</a> · <a href="https://showbizz.net/cinema/denis-villeneuve-attire-les-foules-a-la-premiere-de-dune-troisieme-partie-a-montreal">La première sur Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

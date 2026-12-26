@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 24 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 24 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Les pires cuistots de l'UDA reprennent les fourneaux. La deuxième saison de <em>Nuls en chef</em> commence le mercredi 6 janvier à 20 h sur Noovo et sur Crave, avec Arnaud Soly à l'animation et le chef John Mike comme mentor, confirme Bell Média dans sa programmation d'hiver.</p>
             <figure class="photo-article">
         <img src="img/arnaud-soly-john-mike-bellmedia.svg" alt="Arnaud Soly et le chef John Mike en tablier, souriants, dans la cuisine de Nuls en chef">
@@ -110,6 +115,11 @@
         <p><strong>Sources :</strong> Communiqué de Bell Média, « Un hiver bien rempli attend le public de Noovo dès janvier », 10 décembre 2026 (Nuls en chef, mercredi 20 h dès le 6 janvier, Arnaud Soly et le chef John Mike, douze nouveaux artistes) ; Noovo Moi, 26 novembre 2026 (cohorte complète des douze participants, dix épisodes de 60 minutes, Noovo et Crave) ; Showbizz.net, impressions de la deuxième saison, 24 décembre 2026 (brigade séparée en deux groupes, composition des deux premiers épisodes).</p>
         <p><a href="https://www.bellmedia.ca/fr/salle-de-presse/presse/un-hiver-bien-rempli-attend-le-public-de-noovo-des-janvier/">La programmation d'hiver de Noovo chez Bell Média</a> · <a href="https://showbizz.net/tele/arnaud-soly-brille-toujours-autant-comme-chef-de-brigade-de-nuls-en-chef">Les impressions de Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -273,5 +283,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

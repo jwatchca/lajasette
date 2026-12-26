@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Créateurs · 6 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 6 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Un match de hockey entre créateurs, devant un aréna plein à craquer. Le samedi 21 novembre 2026, l’équipe du streamer Lewislefou affrontait celle d’Olivier Primeau au Centre Vidéotron, à Québec, devant 18 250 personnes. Les billets s’étaient tous vendus en six heures.</p>
 
       <p>L’équipe Primeau a gagné la revanche 5 à 1. Stefano Musacchio, Samuel Haas, Marco Bonami et Chris Mancini ont marqué pour les gagnants, et Olivier Primeau lui-même a préparé le dernier but. Lewislefou a sauvé l’honneur des siens en troisième période, après que deux buts de son équipe eurent été refusés en deuxième.</p>
@@ -116,6 +121,11 @@
       <div class="sources-article">
         <p><strong>Sources :</strong> Agence One Way, couverture en direct du match du 21 novembre 2026 au Centre Vidéotron (pointage final 5 à 1, buteurs et passeurs, 18 250 personnes, billets vendus en six heures, série égale 1 à 1) ; Noovo Moi (couverture du premier match d’avril 2026 et de la revanche).</p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

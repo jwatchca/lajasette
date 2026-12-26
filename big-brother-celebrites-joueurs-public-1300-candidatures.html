@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 15 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 15 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Près de 1300 personnes ont levé la main pour entrer dans la maison de <em>Big Brother Célébrités</em>. Pour la première fois, des joueurs du public partageront l'aventure avec les vedettes, et la production n'a eu que l'embarras du choix.</p>
 
@@ -119,6 +124,11 @@
         <p><strong>Sources :</strong> Noovo Moi, 14 décembre 2026 (près de 1300 candidatures, une cinquantaine de candidats rencontrés en personne, joueurs du public moins nombreux que les célébrités, même expérience et cachet, aucun recrutement direct, citation de David Gauthier, Ève Landry et Frédérick Robichaud déjà annoncés, retour le dimanche 10 janvier à 18 h 30 sur Noovo et Crave). Showbizz.net, 14 décembre 2026 (visite de la maison, un autre dévoilement prévu cette semaine).</p>
         <p><a href="https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/voici-tout-ce-quil-faut-savoir-sur-les-joueurs-du-public-de-big-brother-celebrites/">Les joueurs du public chez Noovo Moi</a> · <a href="https://showbizz.net/tele/photos-visitez-en-primeur-la-nouvelle-maison-de-big-brother-celebrites">La visite de la maison chez Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

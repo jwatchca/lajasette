@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 8 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 8 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p class="verdict-article vrai">Verdict : vrai, emballage gonflé</p>
 
@@ -132,6 +137,11 @@
         <p><strong>Sources :</strong> 7 Jours, « Nouveau chapitre professionnel pour Émily Bégin », 24 novembre 2026 (publication Instagram de l’Agence Elvé citée au complet, date du 23 novembre) ; Monde de Stars, « Émily Bégin entame un nouveau chapitre professionnel », 24 novembre 2026 (annonce de l’agence, parcours de l’artiste) ; Dernière Heure QC, « Coup de théâtre concernant Émily Bégin : une énorme annonce est dévoilée », 8 décembre 2026, 9 h 35 (le titre vérifié, corps de l’article conforme aux faits).</p>
         <p><a href="https://www.7jours.ca/2026/11/24/nouveau-chapitre-professionnel-pour-emily-begin">Lire l’article de 7 Jours</a> · <a href="https://www.mondedestars.com/nouvelles/emily-begin-entame-un-nouveau-chapitre-professionnel">Lire l’article de Monde de Stars</a> · <a href="https://www.derniereheureqc.com/divertissement/vedette/coup-de-theatre-concernant-emily-begin-une-enorme-annonce-est-devoilee">Lire l’article de Dernière Heure QC</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -296,5 +306,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

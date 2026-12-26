@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 11 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 11 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Ça a fait mal, jeudi soir au Centre Bell. Les Canadiens menaient 3 à 2 avec un peu plus de six minutes à jouer, et 24 secondes plus tard, c’était déjà 3 à 3. Anaheim a fini le travail en prolongation et Montréal s’est incliné 4 à 3, une neuvième défaite en dix matchs.</p>
 
@@ -116,6 +121,11 @@
         <p><strong>Sources :</strong> LNH, « Les Ducks victorieux grâce à Sennecke », 10 décembre 2026 (buts de Sennecke, Gauthier et Killorn, victoire de 4 à 3 en prolongation) ; RDS, « Sennecke replonge le CH dans son enfer », 10 décembre 2026 (avance de 3 à 2 perdue en 24 secondes, neuvième défaite en dix matchs) ; Canadiens de Montréal, résumé du match, 11 décembre 2026 (but de Slafkovsky avec 6 min 17 s à jouer).</p>
         <p><a href="https://www.nhl.com/fr/news/ducks-canadiens-resume-match-10-dec-2026">Le résumé de la LNH</a> · <a href="https://www.rds.ca/hockey/canadiens/article/sennecke-replonge-le-ch-dans-son-enfer/">L’article de RDS</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -279,5 +289,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

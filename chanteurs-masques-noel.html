@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 3 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Les masques tombent dans la neige : TVA présente le spécial de Noël de Chanteurs masqués ce dimanche 6 décembre à 19 h.</p>
 
       <figure class="photo-article">
@@ -117,6 +122,11 @@
         <p><strong>Sources :</strong> 7 Jours, « Les autres émissions des Fêtes du 5 au 11 décembre », 3 décembre 2026 (horaire, concept de la soirée, enquêteurs) ; Monde de Stars, « Steph Carse et Marie-Élaine Thibert réunis pour le spécial Noël de Chanteurs masqués », décembre 2026 (duo d'anciens gagnants, retour des sœurs Villeneuve).</p>
         <p><a href="https://www.7jours.ca/2026/12/03/les-autres-emissions-des-fetes-du-5-au-11-decembre">Lire l'article de 7 Jours</a> · <a href="https://www.mondedestars.com/tele/steph-carse-et-marie-elaine-thibert-reunis-pour-le-special-noel-de-chanteurs-masques">Lire l'article de Monde de Stars</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -283,5 +293,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Nostalgie · 16 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 16 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Véronique Cloutier et Jean-Sébastien Girard sont de retour, et ils ouvrent la saison avec un épisode de Noël. Le premier rendez-vous de la troisième saison de <em>Je t’attendais</em> est offert depuis mardi dans la section VÉRO.TV d’ICI TOU.TV EXTRA, avec Michèle Richard et Ricardo comme invités.</p>
 
@@ -119,6 +124,11 @@
         <p><strong>Sources :</strong> Noovo Moi, « Voici comment Jean-Sébastien Girard a appris que le père Noël n’existait pas », 15 décembre 2026 (premier épisode de la saison 3, invités Ricardo et Michèle Richard, citation de Jean-Sébastien Girard, section VÉRO.TV d’ICI TOU.TV EXTRA) ; HollywoodPQ, « Noël avant l’heure avec Véronique Cloutier et Jean-Sébastien Girard! », 15 décembre 2026 (Je t’attendais pour Noël le 15 décembre, épisodes des 22 et 29 décembre, invités de la saison, rendez-vous du mardi).</p>
         <p><a href="https://www.noovomoi.ca/en-vedette/actualites-potins/article/voici-comment-jean-sebastien-girard-a-appris-que-le-pere-noel-nexistait-pas/">L’anecdote racontée par Noovo Moi</a> · <a href="https://hollywoodpq.com/noel-avant-lheure-avec-veronique-cloutier-et-jean-sebastien-girard/">Le calendrier de la saison sur HollywoodPQ</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

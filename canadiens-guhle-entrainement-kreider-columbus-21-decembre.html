@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 21 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 21 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Bonne nouvelle à l’entraînement des Canadiens, lundi au Minnesota. Kaiden Guhle était de retour sur la glace avec ses coéquipiers pour une partie de la séance, au Grand Casino Arena de Saint Paul. Il s’est présenté en premier pour patiner en solitaire, puis il est resté quand le groupe est arrivé.</p>
 
@@ -121,6 +126,11 @@
         <p><strong>Sources :</strong> Canadiens de Montréal, « Mises à jour de l’entraînement, 21 déc. », LNH.com, 21 décembre 2026 (Kaiden Guhle de retour sur la glace avec ses coéquipiers pour une partie de l’entraînement au Grand Casino Arena de Saint Paul, Chris Kreider pourrait revenir mardi à Columbus selon Martin St-Louis, absent depuis une blessure au bas du corps le 12 novembre, match mardi à 19 h au Nationwide Arena) ; RDS, « Canadiens, Kaiden Guhle retrouve ses coéquipiers à l’entraînement », 21 décembre 2026 (Guhle premier sur la patinoire en solitaire puis avec le groupe, blessure au haut du corps subie le 10 décembre contre Anaheim, aucune date de retour avancée, Kreider blessé à un genou, citation de St-Louis sur la profondeur, Ivan Demidov absent du groupe sans nature ni durée dévoilées).</p>
         <p><a href="https://www.nhl.com/fr/canadiens/news/mises-a-jour-de-l-entrainement-21-dec-2026">Le point des Canadiens après l’entraînement</a> · <a href="https://www.rds.ca/hockey/canadiens/article/kaiden-guhle-retrouve-ses-coequipiers/">Le compte rendu de RDS</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -284,5 +294,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

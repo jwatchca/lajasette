@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Vrai ou faux ? · 23 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 23 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p><strong>Trompeur.</strong> Mathilde et Jacob d'Occupation Double Panamá sont bien séparés, mais pas depuis ce matin. Dernière Heure QC a publié mercredi à 8 h 23 un texte intitulé « C'est officiellement la fin pour un autre couple d'OD Panamá », sans nommer le couple dans le titre. La photo qui accompagne le texte montre Fred Robichaud et Alicia Moffet, les animateurs de l'émission, pas Mathilde et Jacob.</p>
             <figure class="photo-article">
         <img src="img/mathilde-jacob-karine-paradis.svg" alt="Mathilde et Jacob d&#x27;OD Panamá, souriants, en tenue de soirée">
@@ -115,6 +120,11 @@
         <p><strong>Sources :</strong> Dernière Heure QC, « C'est officiellement la fin pour un autre couple d'OD Panamá », 23 décembre 2026 à 8 h 23 (titre sans noms, photo de Fred Robichaud et Alicia Moffet) ; Noovo Moi, « C'est terminé entre Mathilde et Jacob d'OD Panama », 13 décembre 2026 (annonce en <em>story</em> Instagram le samedi 12 décembre, OD : Tentations au soleil sur Crave dès le 14 décembre) ; <em>story</em> Instagram de Mathilde Turcotte, 12 décembre 2026 à 10 h 50, citation exacte.</p>
         <p><a href="https://www.derniereheureqc.com/divertissement/vedette/c-est-officiellement-la-fin-pour-un-autre-couple-d-od-panama">L'article de Dernière Heure QC</a> · <a href="https://www.noovomoi.ca/en-vedette/actualites-potins/article/cest-termine-entre-mathilde-et-jacob-dod-panama/">La séparation sur Noovo Moi</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -278,5 +288,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Musique · 9 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 9 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Mardi, Radio-Canada a dévoilé les noms des 20 artistes qui participeront à la cinquième saison de <em>Zénith</em>, la compétition musicale animée par Véronique Cloutier. Parmi eux, une surprise pour les nostalgiques de la chanson québécoise. Chatelaine, la voix de <em>Corps à corps</em>, sera de la partie.</p>
 
@@ -116,6 +121,11 @@
         <p><strong>Sources :</strong> 7 Jours, « Après des années loin des projecteurs, la chanteuse Chatelaine rejoint ce projet télé », 8 décembre 2026 (dévoilement des 20 artistes, génération des Boomers, entrevue de juillet 2025, date de début) ; CTVM, « Radio-Canada : voici les 20 artistes qui brilleront à Zénith dès le 7 janvier 2027 », 8 décembre 2026 (les quatre générations, les capitaines, la finale du 25 mars 2027) ; Monde de Stars, « On connaît maintenant les 20 participants de la prochaine saison de Zénith », 8 décembre 2026.</p>
         <p><a href="https://www.7jours.ca/2026/12/08/apres-des-annees-loin-des-projecteurs-la-chanteuse-chatelaine-rejoint-ce-projet-tele">Lire l’article de 7 Jours</a> · <a href="https://ctvm.info/radio-canada-voici-les-20-artistes-qui-brilleront-a-zenith-des-le-7-janvier-2027/">Lire l’article de CTVM</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -280,5 +290,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

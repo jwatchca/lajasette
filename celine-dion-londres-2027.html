@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Musique · 5 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Céline Dion retourne à Londres. La chanteuse sera la tête d'affiche du festival BST Hyde Park pour deux concerts, les jeudi 8 et vendredi 9 juillet 2027, selon le communiqué officiel du festival publié le 4 décembre 2026. Ce seront ses premiers concerts au Royaume-Uni en huit ans : sa dernière présence là-bas remontait au même festival, en 2019.</p>
 
       <p>Ses admirateurs s'en doutaient depuis la veille : le 3 décembre, un message mystère publié sur son compte Instagram, « <em>A special announcement coming soon</em> » (une annonce spéciale s'en vient), avait mis la puce à l'oreille de bien du monde. La réponse est arrivée le lendemain.</p>
@@ -121,6 +126,11 @@
         <p><a href="https://www.celinedion.com/news/american-express-presents-bst-hyde-park-announces-the-return-of-a-global-icon-to-the-london-stage/">Lire le communiqué sur le site officiel de Céline Dion (en anglais)</a></p>
         <p><a href="https://www.nme.com/news/music/celine-dion-bst-hyde-park-london-2027-tickets-3915595">Lire l'article de NME (en anglais)</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -287,5 +297,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

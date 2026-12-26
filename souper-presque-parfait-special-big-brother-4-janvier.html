@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 17 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 17 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Avant même le début de la saison 7 de <em>Big Brother Célébrités</em>, cinq anciens colocs vont se retrouver autour d’une table. <em>Un souper presque parfait</em> recommence après les Fêtes avec un spécial <em>Big Brother Célébrités</em>, du lundi 4 janvier au vendredi 8 janvier à 18 h 30 sur Noovo.</p>
 
@@ -114,6 +119,11 @@
         <p><strong>Sources :</strong> Noovo Moi, « Voici quelles célébrités de Big Brother participeront à Un souper presque parfait », 17 décembre 2026 (spécial du 4 au 8 janvier à 18 h 30 sur Noovo, Normand D’Amour, Christophe Dupéré, Pascale Marineau, Kate Moya et Oussama Farres, cinq colocs de la saison 6 réunis un an après le début de leur aventure).</p>
         <p><a href="https://www.noovomoi.ca:443/en-vedette/actualites-potins/article/voici-quelles-celebrites-de-big-brother-participeront-a-un-souper-presque-parfait/">Les cinq noms sur Noovo Moi</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -277,5 +287,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

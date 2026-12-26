@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Créateurs · 14 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 14 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Si votre Instagram faisait des siennes cette nuit, ce n’était pas votre téléphone. Une panne a touché Instagram, Facebook et WhatsApp dans la nuit de dimanche à lundi, un peu partout dans le monde. Ce matin, Meta dit que le problème est réglé.</p>
 
@@ -119,6 +124,11 @@
         <p><strong>Sources :</strong> Reuters, 14 décembre 2026 (panne d’Instagram, Facebook, WhatsApp et Muse, services rétablis lundi, citation d’Andy Stone sur X, perturbations importantes sur WhatsApp Business, le gestionnaire de publicités et l’API Marketing selon la page d’état de Meta) ; Downdetector, chiffres rapportés le 14 décembre 2026 (plus de 180 000 signalements pour Instagram, environ 40 000 pour Facebook, moins de 200 signalements Instagram vers 6 h 40, heure de l’Est) ; Baystreet, 14 décembre 2026 (photos qui ne partaient pas sur WhatsApp, fils Facebook qui ne chargeaient pas, écrans de nouveaux utilisateurs sur Instagram).</p>
         <p><a href="https://northlandnewsradio.com/2026/12/13/metas-instagram-facebook-whatsapp-down-for-thousands-of-us-users-downdetector-shows/">L’article de Reuters</a> · <a href="https://www.baystreet.ca/amp/articles/techinsider.aspx?articleid=126116">L’article de Baystreet</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

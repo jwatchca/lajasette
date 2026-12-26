@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Musique · 7 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 7 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Charlotte Cardin fera ses débuts au cinéma, et ce sera pour faire entendre son nouvel album avant tout le monde. La chanteuse a annoncé vendredi 4 décembre la sortie de <em>Midnight, mon amour, le film</em>, un film musical immersif réalisé par Sébastien Duguay. Il sera projeté dans une sélection de cinémas au Québec et ailleurs au Canada les 21, 22 et 24 janvier 2027, une semaine avant la sortie de son troisième album, le 29 janvier. Les billets sont en vente depuis le 4 décembre.</p>
 
       <blockquote class="citation-exergue">
@@ -120,6 +125,11 @@
         <p><strong>Sources :</strong> Noovo Moi, « Charlotte Cardin fera ses débuts au cinéma », 4 décembre 2026 (dates, salles au Québec, synopsis, durée) ; Cinoche, « Charlotte Cardin sur grand écran bientôt », 4 décembre 2026 (trois jours de projections, billets en quantité limitée) ; Piece of Magic Entertainment, communiqué, 4 décembre 2026 (réalisation de Sébastien Duguay, dates internationales, mise en vente des billets) ; billie, « Charlotte Cardin surprend ses fans avec un film présenté au cinéma avant la sortie de son album », 4 décembre 2026 (la publication Instagram de l'artiste) ; Tribune Tendance, « Charlotte Cardin nous dévoile une bonne nouvelle... », 4 décembre 2026 (dates 21, 22 et 24 janvier, cinémas participants).</p>
         <p><a href="https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/charlotte-cardin-fera-ses-debuts-au-cinema/">Lire l'article de Noovo Moi</a> · <a href="https://www.cinoche.com/actualites/charlotte-cardin-sur-grand-ecran-bientot">Lire l'article de Cinoche</a> · <a href="https://www.pieceofmagic.com/news/charlotte-cardin-parlophone-cult-nation-l-or%C3%A9al-paris-and-piece-of-magic-entertainment-join-forces-for-an-exclusive-cinema-premiere-of-her-new-album/">Lire le communiqué de Piece of Magic Entertainment</a> · <a href="https://www.billie.ca/Charlotte-Cardin-au-cinema-avec-Midnight-Mon-Amour-le-film">Lire l'article de billie</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -284,5 +294,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

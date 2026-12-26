@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 12 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 12 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Pas de <em>Fureur</em> ce soir, mais la case de 19 h à ICI Télé reste musicale. <em>Le Grand concert de la francophonie</em> prend le relais pour 90 minutes, animé par Garou et Cyril Féraud. Le spectacle a été capté en août à l’Agora du Port de Québec, pendant la SuperFrancoFête.</p>
 
@@ -114,6 +119,11 @@
         <p><strong>Sources :</strong> 7 Jours, « La Fureur cède sa place à une autre soirée musicale samedi prochain », 7 décembre 2026 (samedi 12 décembre à 19 h à ICI Télé, Garou et Cyril Féraud, artistes invités, rattrapage sur ICI TOU.TV) ; Showbizz.net, « Voici ce qui remplacera La Fureur samedi prochain », décembre 2026 (enregistré à l’Agora du Port de Québec, duo Diane Dufresne et Isabelle Boulay) ; Monde de Stars, décembre 2026 (hommage à Michel Sardou, Dans un cinéma près de chez vous à 20 h 30).</p>
         <p><a href="https://www.7jours.ca/2026/12/07/la-fureur-cede-sa-place-a-une-autre-soiree-musicale-samedi-prochain">L’article de 7 Jours</a> · <a href="https://showbizz.net/tele/voici-ce-qui-remplacera-la-fureur-samedi-prochain">L’article de Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -277,5 +287,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

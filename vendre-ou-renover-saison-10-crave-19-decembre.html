@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 19 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 19 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Les abonnés de Crave n’ont pas à attendre janvier. La dixième saison de <em>Vendre ou rénover au Québec</em> est déposée en entier sur la plateforme dès aujourd’hui, le 19 décembre, plus de deux semaines avant son arrivée à Canal Vie.</p>
 
@@ -121,6 +126,11 @@
         <p><strong>Sources :</strong> Noovo Moi, « Maïka Desnoyers et Daniel Corbin annoncent une bonne nouvelle au fans de Vendre ou rénover », 11 décembre 2026 (nouveaux épisodes sur Crave dès le 19 décembre, saison à Canal Vie le 5 janvier à 20 h, annonce en vidéo sur le plateau, Maïka précise qu’ils ne sont pas en couple) ; Showbizz.net, « Bonne nouvelle pour les fans de Vendre ou rénover au Québec », 11 décembre 2026 (dixième saison, saison entière déposée sur Crave le 19 décembre, citation de Maïka sur les reprises, Daniel promet du gros stock, Canal Vie le mardi 5 janvier 2027 à 20 h).</p>
         <p><a href="https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/maika-desnoyers-et-daniel-corbin-annoncent-une-bonne-nouvelle-au-fans-de-vendre-ou-renover/">L’annonce sur Noovo Moi</a> · <a href="https://showbizz.net/tele/bonne-nouvelle-pour-les-fans-de-vendre-ou-renover-au-quebec">Les dates sur Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -284,5 +294,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

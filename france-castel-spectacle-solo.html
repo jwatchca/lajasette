@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Musique · 7 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 7 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Dimanche soir, France Castel était le cadeau surprise de Stéphane Rousseau dans le spécial de Noël de <em>Chanteurs masqués</em>. Derrière la boîte, c'est elle qui chantait <em>Blue Christmas</em>, la chanson d'Elvis. Le lendemain, dans une entrevue à 7 Jours, elle racontait ce moment avec beaucoup de tendresse, et elle confirmait la suite : à 82 ans, elle remonte sur scène en solo, plus de 50 ans après son dernier spectacle. <em>France Castel en rappels</em>, 90 minutes de chansons, dès le 7 février 2027 au Théâtre Le Patriote, à Sainte-Agathe-des-Monts.</p>
 
       <figure class="photo-article">
@@ -115,6 +120,11 @@
         <p><strong>Sources :</strong> 7 Jours, « Après Chanteurs masqués, France Castel se confie sur un Noël qu'elle n'oubliera jamais », 6 décembre 2026 (entrevue : le cadeau de Stéphane Rousseau, Blue Christmas, le costume, les préparatifs du spectacle) ; Vedette Québec, « Après l'annonce, France Castel se confie pour une rare fois », 29 octobre 2026 (première le 7 février 2027 au Théâtre Le Patriote, 90 minutes) ; Tribune Tendance, « France Beaudoin prépare quelque chose de spécial avec France Castel et ça promet! », 7 décembre 2026 (production Pamplemousse, Jean-Benoît Lasanté, trois choristes) ; 7 Jours, « Hommage à France Castel : les touchantes confidences d'artistes qui l'admirent », 29 octobre 2026 (France Beaudoin produit le spectacle, retour en solo après plus de 50 ans).</p>
         <p><a href="https://www.7jours.ca/2026/12/06/apres-chanteurs-masques-france-castel-se-confie-sur-un-noel-quelle-noubliera-jamais">Lire l'entrevue de 7 Jours</a> · <a href="https://vedettequebec.com/2026/10/29/apres-annonce-france-castel-se-confie-rare-fois/">Lire l'article de Vedette Québec</a> · <a href="https://tribunetendance.com/france-beaudoin-prepare-quelque-chose-de-special-avec-france-castel-et-ca-promet/">Lire l'article de Tribune Tendance</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -279,5 +289,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

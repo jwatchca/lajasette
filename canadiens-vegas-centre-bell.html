@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 8 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 8 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Dimanche soir, le Centre Bell y croyait. Les Canadiens menaient 1 à 0 contre les Sénateurs d'Ottawa, ils avaient le match en main, et tout a basculé en 39 secondes en troisième période. Dylan Cozens a créé l'égalité en surnombre, puis Stephen Halliday a marqué le but gagnant autour du filet de Jakub Dobes. Défaite 2 à 1, au lendemain d'une victoire libératrice contre les Panthers de la Floride.</p>
 
@@ -118,6 +123,11 @@
         <p><strong>Sources :</strong> RDS, « Le Tricolore se brûle en l’espace de 39 secondes », 7 décembre 2026 (défaite contre Ottawa, 500e point de Suzuki, citations de Martin St-Louis) ; LNH, sommaire du match Canadiens contre Sénateurs, 6 décembre 2026 ; Habs Eyes on the Prize, « Canadiens vs. Golden Knights: Game preview and how to watch », 8 décembre 2026 (heure, diffuseurs, fiches, forme récente) ; L’Hebdo, « Programmation TVA » (dernier épisode d’automne d’Alertes, Fabien Cloutier : Délicat) ; Maple TV Guide, horaire ICI Télé du 8 décembre 2026 (L’autre mâle alpha, Les poilus des Fêtes).</p>
         <p><a href="https://www.rds.ca/hockey/canadiens/article/le-tricolore-se-brule-en-lespace-de-39-secondes/">Lire l’article de RDS</a> · <a href="https://www.nhl.com/canadiens/news/ott-mtl-game-recap-dec-6-2026">Lire le sommaire de la LNH</a> · <a href="https://www.habseyesontheprize.com/canadiens-golden-knights-2026-12-08-game-preview-start-time-tale-of-the-tape-and-how-to-watch-tv-listings/">Lire l’avant-match de Habs Eyes on the Prize</a> · <a href="https://lhebdo.ca/programmation-tva/">Lire la programmation TVA</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

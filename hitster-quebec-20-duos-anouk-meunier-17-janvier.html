@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Musique · 22 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 22 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Les 20 duos de <em>Hitster Québec</em> sont dévoilés. La bande-annonce de la nouveauté de l’hiver à TVA est sortie lundi, avec les artistes invités et les équipes qui testeront leurs connaissances musicales dès le dimanche 17 janvier à 19 h 30. Anouk Meunier anime, épaulée par Jean-Sébastien Houle, maître de la ligne du temps et <em>DJ</em> de la compétition.</p>
 
@@ -116,6 +121,11 @@
         <p><strong>Sources :</strong> 7 Jours, « Hitster Québec, voyez la bande-annonce et découvrez les participants », 21 décembre 2026 (bande-annonce dévoilée lundi, 20 duos, Anouk Meunier et Jean-Sébastien Houle, prix de 50 000 $, 15 épisodes, artistes invités, début le dimanche 17 janvier à 19 h 30 à TVA, TVA+ et illico+, coproduction Attraction et Déferlantes avec Québecor Contenu, format Fremantle) ; Showbizz.net, « Dévoilement des participants de Hitster Québec », 22 décembre 2026 (Johanne et Jordan de MasterChef Québec saison 2, Michel Dorion et Jean-Marc).</p>
         <p><a href="https://www.7jours.ca/2026/12/21/hitster-quebec-voyez-la-bande-annonce-et-decouvrez-les-participants">Les 20 duos sur 7 Jours</a> · <a href="https://showbizz.net/tele/trois-visages-connus-parmi-les-participants-de-hitster-quebec">Les visages connus sur Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -279,5 +289,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

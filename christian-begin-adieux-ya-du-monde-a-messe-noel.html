@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 24 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 24 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Ce soir, Christian Bégin s'assoit une dernière fois dans son église désacralisée. Y'a du monde à messe tire sa révérence avec un spécial de Noël de deux heures, ce jeudi 24 décembre à 21 h 30 à Télé-Québec, après dix saisons à l'antenne.</p>
             <figure class="photo-article">
         <img src="img/christian-begin-2016-commons.svg" alt="Christian Bégin, lunettes et barbe grise, les bras croisés, en tablier Curieux Bégin">
@@ -110,6 +115,11 @@
         <p><strong>Sources :</strong> Communiqué de Télé-Québec repris par CTVM le 18 décembre 2026 (Belle et Bum des Fêtes le 24 décembre à 20 h, Y'a du monde à messe de Noël à 21 h 30, spécial de deux heures, invités Ève Côté, Marwah Rizqy, Patrice Bélanger et Normand Brault, conte de Daniel Boucher, prestations de Marie Denise Pelletier, Bobby Bazini, Kim Richardson et Lumière, adieux après dix saisons).</p>
         <p><a href="https://ctvm.info/tele-quebec-la-veille-de-noel-a-tele-quebec-on-fete-tout-en-musique-et-en-emotion/">La veille de Noël à Télé-Québec sur CTVM</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -273,5 +283,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

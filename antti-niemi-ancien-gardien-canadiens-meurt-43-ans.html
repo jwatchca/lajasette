@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 20 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 20 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Triste nouvelle pour les partisans des Canadiens. Antti Niemi est mort samedi à Vantaa, en Finlande, à 43 ans. Le club l’a confirmé dimanche et dit pleurer la perte de son ancien gardien.</p>
 
@@ -118,6 +123,11 @@
         <p><strong>Sources :</strong> Canadiens de Montréal, « L’ancien gardien des Canadiens Antti Niemi s’éteint à l’âge de 43 ans », 20 décembre 2026 (décès le 19 décembre à Vantaa, 43 ans, Canadiens de 2017 à 2019, 36 matchs, dossier de 15-11-6, premier gardien finlandais à gagner la coupe Stanley avec Chicago en 2010, 464 matchs, 242 victoires, moyenne de 2,57, pourcentage de ,912, bronze à Sotchi en 2014) ; TVA Sports, « L’ancien gardien du Canadien Antti Niemi meurt à 43 ans », 20 décembre 2026 (médias finlandais dimanche, beau-père Timo Nummelin à Iltalehti, épouse Jonna Nummelin-Niemi et accident à la maison, déclaration des Canadiens sur X) ; RDS, « Antti Niemi est décédé à l’âge de 43 ans », 20 décembre 2026 (décès subit chez lui samedi, causes non dévoilées, deux saisons à Montréal).</p>
         <p><a href="https://www.nhl.com/fr/canadiens/news/l-ancien-gardien-des-canadiens-antti-niemi-s-eteint-a-l-age-de-43-ans">L’hommage des Canadiens</a> · <a href="https://www.tvasports.ca/article/lancien-gardien-du-canadien-antti-niemi-meurt-a-43-ans-19786716">La nouvelle sur TVA Sports</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -281,5 +291,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

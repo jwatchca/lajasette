@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 17 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 17 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Chris Kreider a patiné avec ses coéquipiers jeudi matin à Brossard. L’attaquant des Canadiens, absent depuis le 12 novembre à cause d’une blessure à un genou, a pris part à l’entraînement régulier après s’être exercé en solitaire. Il fera aussi le voyage de l’équipe avant le congé de Noël, tout comme Kaiden Guhle et Ivan Demidov.</p>
 
@@ -121,6 +126,11 @@
         <p><strong>Sources :</strong> TVA Sports, « Canadien : Chris Kreider, Kaiden Guhle et Ivan Demidov feront le voyage », 17 décembre 2026 (entraînement régulier de Kreider jeudi, 16 matchs ratés, blessure au genou du 12 novembre, absence prévue de six à huit semaines, Guhle absent depuis le 10 décembre, Demidov blessé au haut du corps, gardien partant inconnu) ; RDS, « Canadiens : Un match énorme face aux Sabres selon l’entraîneur et son capitaine », 17 décembre 2026 (classement serré, Montréal 40 points et Buffalo 37, deux victoires de suite contre trois pour les Sabres, duels d’octobre gagnés en bris d’égalité, voyage Buffalo, Minnesota et Columbus).</p>
         <p><a href="https://www.tvasports.ca/article/canadien-chris-kreider-kaiden-guhle-et-ivan-demidov-feront-le-voyage-2083284718">Le voyage des trois blessés sur TVA Sports</a> · <a href="https://www.rds.ca/hockey/canadiens/article/un-match-enorme-face-aux-sabres-selon-le-capitaine-et-son-entraineur/">Le match énorme raconté par RDS</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -284,5 +294,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

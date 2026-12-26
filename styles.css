@@ -1523,3 +1523,87 @@ a.mini-carte[href="vrai-ou-faux-od-panama-parents.html"] img { object-position: 
 .carte-visuel:has(> a.visuel[href="pascal-morrissette-mini-short-dore-zenith-gatineau.html"]).carte-photo img { object-position: 50% 8%; }
 .carte-visuel:has(> a.visuel[href="charlotte-cardin-felix-star-academy-france.html"]).carte-photo img { object-position: 50% 10%; }
 .carte-visuel:has(> a.visuel[href="charlotte-cardin-midnight-mon-amour-film.html"]).carte-photo img { object-position: 50% 10%; }
+
+/* Bouton partager des articles, ajouté le 2026-12-25 à la demande de Philippe. */
+.partage-article {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem 0.9rem;
+  margin: 1rem 0 1.35rem;
+}
+
+.partage-article-bas {
+  margin: 1.6rem 0 0.4rem;
+  padding-top: 1.2rem;
+  border-top: 2px solid var(--ligne);
+}
+
+.bouton-partager {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 52px;
+  padding: 0.75rem 1.15rem;
+  border: 3px solid var(--encre-potin);
+  border-radius: 999px;
+  background: var(--bleu-quebec);
+  color: var(--blanc-flash);
+  box-shadow: 4px 4px 0 var(--encre-potin);
+  font: inherit;
+  font-weight: 800;
+  line-height: 1.2;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bouton-partager svg {
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
+.bouton-partager:hover {
+  background: var(--bleu-fonce);
+}
+
+.bouton-partager:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--encre-potin);
+}
+
+.bouton-partager:focus-visible {
+  outline: 4px solid var(--rose-punch);
+  outline-offset: 3px;
+}
+
+.partage-retour {
+  display: none;
+  padding: 0.35rem 0.7rem;
+  border: 2px solid var(--encre-potin);
+  border-radius: 999px;
+  background: var(--bleu-tinte);
+  color: var(--encre-potin);
+  font-size: 0.92rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.partage-retour.visible {
+  display: inline-block;
+}
+
+@media (max-width: 520px) {
+  .bouton-partager {
+    width: 100%;
+    min-height: 56px;
+    font-size: 1.05rem;
+  }
+
+  .partage-retour {
+    margin: 0 auto;
+    text-align: center;
+  }
+}

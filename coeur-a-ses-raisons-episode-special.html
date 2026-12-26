@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Nostalgie · 7 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 7 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Vingt ans après, les Montgomery sont de retour. Marc Labrèche, Anne Dorval et Pierre Brassard ont renfilé les habits de Brett Montgomery, Criquette Rockwell et Ridge Taylor le temps d'un épisode spécial du <em>Cœur a ses raisons</em>, offert gratuitement sur Crave dès aujourd'hui, lundi 7 décembre. Un retour pour la bonne cause, et un seul épisode : ce n'est pas une nouvelle saison.</p>
 
       <figure class="photo-article">
@@ -125,6 +130,11 @@
         <p><strong>Sources :</strong> Noovo Moi, « Le cœur a ses raisons : un épisode spécial à découvrir gratuitement sur Crave », 30 novembre 2026 (distribution, intrigue, capsules, gratuité) ; Noovo Moi, « Voyez les premières images du grand retour du Cœur a ses raisons », 30 novembre 2026 (décor reconstitué, campagne) ; 7 Jours, « "Le cœur à ses raisons" revient enfin avec un épisode spécial », 30 novembre 2026 (annonce, bande-annonce) ; Vedette Québec, « Marc Labrèche fait une précision importante sur le retour du Cœur à ses raisons », 2 décembre 2026 (une seule journée de tournage, citation d'Échos Vedettes) ; WKND, « Le cœur a ses raisons revient pour un épisode spécial! », 30 novembre 2026 (campagne, aucune suite annoncée) ; Crave, fiche de l'épisode spécial (durée de 11 minutes).</p>
         <p><a href="https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/le-coeur-a-ses-raisons-un-episode-special-a-decouvrir-gratuitement-sur-crave/">Lire l'article de Noovo Moi</a> · <a href="https://www.7jours.ca/2026/11/30/le-cur-a-ses-raisons-revient-enfin-avec-un-episode-special">Lire l'article de 7 Jours</a> · <a href="https://vedettequebec.com/2026/12/02/marc-labreche-fait-precision-importante-retour-coeur-a-ses-raisons/">Lire l'article de Vedette Québec</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -289,5 +299,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

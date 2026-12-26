@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 25 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 25 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Demain, le Centre Bell reçoit Toronto pour le Boxing Day, et Lane Hutson arrive avec un record de 50 ans dans le viseur. Il lui faut quatre points pour dépasser Guy Lapointe au sommet des défenseurs du Canadien en une année civile.</p>
             <figure class="photo-article">
         <img src="img/lane-hutson-usa-2023-commons.svg" alt="Lane Hutson en uniforme des États-Unis, numéro 20, en mai 2023">
@@ -110,6 +115,11 @@
         <p><strong>Sources :</strong> NHL On Tap, 25 décembre 2026 (Boxing Day de la LNH pour la première fois depuis 2015, 11 matchs, Toronto à Montréal samedi 19 h à TVA Sports, 13e Boxing Day entre les deux clubs, Montréal 18-12-8 et 3-0-3 à ses six derniers matchs, Toronto 12-21-6, Hutson 76 points depuis le 1er janvier, 13 buts et 63 aides, quatre points pour dépasser les 79 de Guy Lapointe en 1976, Matthews à la recherche de son 30e but contre Montréal) ; calendrier des Canadiens, matchs les 26, 27, 29 et 31 décembre.</p>
         <p><a href="https://www.syckos.com/stories/nhl-on-tap-canadiens-can-extend-point-streak-tomorrow-24AMME">NHL On Tap du 25 décembre</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -273,5 +283,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 12 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 12 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Un match en plein après-midi, ça change le rythme du samedi. Les Canadiens affrontent les Blue Jackets à Columbus dès 13 h, avec un avant-match à compter de 12 h 30 à RDS. Montréal cherche une dixième victoire en seize matchs sur les patinoires adverses, pendant que sa fiche à la maison, 6-8-4, raconte une tout autre histoire.</p>
 
@@ -114,6 +119,11 @@
         <p><strong>Sources :</strong> RDS, « Avant-match à 12 h 30 sur RDS : le 1er chapitre d’une trilogie à Columbus », 12 décembre 2026 (match à 13 h, fiche à l’étranger et à domicile, absence de Guhle, Dobes devant le filet, retour probable de Reinbacher, Bolduc de retour à l’entraînement, duels du 22 et du 29 décembre, Edmonton lundi) ; The Hockey News, aperçu du match, 12 décembre 2026 (13 h au Nationwide Arena, fiches des deux équipes).</p>
         <p><a href="https://www.rds.ca/hockey/canadiens/article/avant-match-a-12-h-30-sur-rds-le-1er-chapitre-dune-trilogie-a-columbus/">L’avant-match de RDS</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -277,5 +287,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

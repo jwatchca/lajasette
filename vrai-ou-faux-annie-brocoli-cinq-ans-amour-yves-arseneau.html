@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Vrai ou faux ? · 21 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 21 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p class="verdict-article trompeur">Trompeur sur la forme, vrai sur le fond. Le post qui crie « Ça vient d’être annoncé concernant Annie Brocoli » cache une nouvelle toute simple. Annie Brocoli et son amoureux Yves Arseneau fêtent cinq ans d’amour. Aucun bébé surprise là-dedans.</p>
 
@@ -126,6 +131,11 @@
         <p><strong>Sources :</strong> Dernière Heure QC, « Ça vient d’être annoncé concernant Annie Brocoli », 18 décembre 2026 à 17 h 22 (titre sans la nouvelle, contenu réel sur les cinq ans d’amour d’Annie Brocoli et Yves Arseneau) ; Monde de Stars, « Annie Brocoli publie de rares photos de son amoureux pour souligner une grande étape de leur couple », décembre 2026 (photos publiées le vendredi 18 décembre, rencontre le samedi 18 décembre 2021 à 10 h jour de pleine lune, tradition des samedis à 10 h, des 18 et des pleines lunes, Yves Arseneau originaire des Îles-de-la-Madeleine et chef éclairagiste, rencontre via Facebook Rencontres, vie commune depuis le 1er février 2024 à Rougemont) ; Vedette Québec, « Annie Brocoli souligne une étape importante avec son chum », 18 décembre 2026 (même citation et même rencontre) ; 7 Jours, 15 décembre 2026, consulté pour le contexte du couple. Capture de la publication Tout Qc fournie par un lecteur et consultée le 20 décembre 2026.</p>
         <p><a href="https://www.derniereheureqc.com/divertissement/vedette/ca-vient-d-etre-annonce-concernant-annie-brocoli">L’article au titre caché sur Dernière Heure QC</a> · <a href="https://www.mondedestars.com/potins/annie-brocoli-publie-de-rares-photos-de-son-amoureux-pour-souligner-une-grande-etape-de-leur-couple">Les cinq ans d’amour sur Monde de Stars</a> · <a href="https://vedettequebec.com/2026/12/18/annie-brocoli-souligne-etape-importante-chum/">La même nouvelle sur Vedette Québec</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -289,5 +299,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

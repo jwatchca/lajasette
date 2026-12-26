@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 19 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 19 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Les Canadiens menaient 3 à 1 en troisième période vendredi soir à Buffalo. Ils repartent quand même avec un seul point. Zach Benson a marqué après 13 secondes de prolongation et les Sabres ont gagné 4 à 3, leur quatrième victoire de suite en prolongation, une première dans l’histoire de la LNH.</p>
 
@@ -118,6 +123,11 @@
         <p><strong>Sources :</strong> LNH.com, « Les Canadiens échappent l’avance à Buffalo », 18 décembre 2026 (Benson après 13 secondes de prolongation, Thompson un but et deux passes, Dahlin trois passes, Suzuki un but et une passe, fiche de 17-12-7, Hutson 88e point de 2026 devant Larry Robinson) ; TSN, « Zach Benson scores in OT, Buffalo Sabres beat Montreal Canadiens for 4th straight win », 18 décembre 2026 (quatrième victoire de suite de Buffalo en prolongation, une première dans la LNH, Metsa et Thompson en troisième, prochain match des Canadiens samedi soir au Minnesota).</p>
         <p><a href="https://www.nhl.com/fr/news/canadiens-sabres-resume-match-18-dec-2026">Le résumé du match sur LNH.com</a> · <a href="https://www.tsn.ca:443/nhl/article/benson-scores-in-ot-sabres-beat-canadiens-for-4th-straight-win/">Le résumé du match sur TSN</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -281,5 +291,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

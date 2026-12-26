@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Vrai ou faux ? · 17 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 17 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p class="verdict-article faux">Verdict : non confirmé</p>
 
@@ -118,6 +123,11 @@
         <p><strong>Sources :</strong> Dernière Heure QC, « Gigantesque coup de théâtre concernant Big Brother Célébrités et une grande vedette québécoise », 16 décembre 2026 (vidéo de Liliane et Coco, indices rapportés, théories Mike Ward et Silvi Tourigny dans les commentaires, aucune confirmation de la production ni de Mike Ward, trois candidats confirmés) ; Noovo Moi, « Une célèbre créatrice de contenu annonce sa participation à Big Brother », 15 décembre 2026 (Cocottee troisième célébrité confirmée, saison dès le 10 janvier à 18 h 30) ; Bell Média, « Un hiver bien rempli attend le public de Noovo dès janvier », 10 décembre 2026 (Marie-Mai à l’animation, dès le 10 janvier, dimanche au jeudi à 18 h 30).</p>
         <p><a href="https://www.derniereheureqc.com/divertissement/vedette/gigantesque-coup-de-theatre-concernant-big-brother-celebrites-et-une-grande-vedette-quebecoise">Le texte de Dernière Heure QC</a> · <a href="https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/une-celebre-creatrice-de-contenu-annonce-sa-participation-a-big-brother/">Cocottee confirmée sur Noovo Moi</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -281,5 +291,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

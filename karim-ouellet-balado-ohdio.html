@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Radio et balados · 6 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 6 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Il y a des voix qu’on n’a pas fini d’entendre. Radio-Canada OHdio annonce « Karim Ouellet : sur les traces du renard », une série balado en cinq épisodes qui replonge dans le parcours de l’auteur-compositeur-interprète, de ses premières aventures musicales à Québec jusqu’à son ascension. Elle sera disponible à compter du mardi 8 décembre 2026.</p>
 
       <p>La série est réalisée par Catherine-Ève Gadoury, et le récit est guidé par Heythem Tlili, un ami de longue date de Karim. C’est donc une voix proche qui nous fait visiter les lieux, les rencontres et les chansons qui ont fait de lui une figure marquante de la musique québécoise.</p>
@@ -116,6 +121,11 @@
       <div class="sources-article">
         <p><strong>Sources :</strong> Radio-Canada, communiqué « Karim Ouellet : sur les traces du renard » (série balado en cinq épisodes, réalisation de Catherine-Ève Gadoury, récit guidé par Heythem Tlili, disponibilité le 8 décembre 2026 sur Radio-Canada OHdio) ; Grizzly Fuzz, page de la soirée de lancement du 8 décembre 2026 (228, rue Saint-Joseph Est, Québec ; portes à 19 h, prises de parole à 20 h, <em>DJ sets</em> de Dj Mojah, KNLO et Eman, admission gratuite avec réservation obligatoire, événement complet).</p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

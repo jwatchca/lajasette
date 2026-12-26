@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 12 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 12 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Dimanche soir, pas de <em>Tout le monde en parle</em>. Guy A. Lepage et son équipe ont présenté leur dernière émission de 2026 le 6 décembre, et la case de 20 h à ICI Télé change de visage pour les Fêtes. Ce dimanche 13 décembre, c’est Fred Pellerin qui prend la place avec <em>La descente aux affaires</em>.</p>
 
@@ -114,6 +119,11 @@
         <p><strong>Sources :</strong> Monde de Stars, « Pas de Tout le monde en parle ce dimanche, voici ce qui sera diffusé à la place », 11 décembre 2026 (dernière émission le 6 décembre, Fred Pellerin le 13 décembre à 20 h, captation de 98 minutes déjà sur ICI TOU.TV, dimanches du 20 et du 27 décembre, retours du 10 et du 17 janvier) ; Comédie Geek, 11 décembre 2026 (mêmes dates et même grille) ; programmation des Fêtes de Radio-Canada, reprise par Monde de Stars en novembre 2026 (Toussaint Brodeur et le coffre-fort).</p>
         <p><a href="https://www.mondedestars.com/tele/pas-de-tout-le-monde-en-parle-ce-dimanche-voici-ce-qui-sera-diffuse-a-la-place">L’article de Monde de Stars</a> · <a href="https://comediegeek.com/2026/12/11/tout-le-monde-en-parle-relache-fetes-fred-pellerin-retour-janvier-2027/">L’article de Comédie Geek</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -277,5 +287,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

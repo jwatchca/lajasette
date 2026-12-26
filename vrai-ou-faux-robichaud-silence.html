@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Vrai ou faux ? · 5 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p class="verdict-article faux">Verdict : faux</p>
 
       <p>Le titre était accrocheur : « Fred Robichaud brise le silence concernant la controverse avec le père de la fille d'Alicia Moffet ». Quand un animateur « brise le silence », on s'attend à une déclaration, une entrevue, au moins quelques mots de sa part. On a donc lu l'article au complet, jusqu'à la dernière ligne. Voici ce qu'on y a trouvé.</p>
@@ -124,6 +129,11 @@
         <p><a href="https://www.derniereheureqc.com/divertissement/vedette/fred-robichaud-brise-le-silence-concernant-la-controverse-avec-le-pere-de-la-fille-d-alicia-moffet">Lire l'article au titre analysé, sur Dernière Heure QC</a></p>
         <p><a href="https://tribunetendance.com/fred-robichaud-pose-un-geste-qui-ne-passe-pas-inapercu-apres-la-sortie-du-pere-de-la-fille-dalicia-moffet/">Le même geste, raconté sans promesse de déclaration, sur Tribune Tendance</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -290,5 +300,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

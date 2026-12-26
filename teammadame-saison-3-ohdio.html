@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Radio et balados · 6 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 6 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Bonne nouvelle pour les curieuses et les curieux d’histoire : <em>TeamMadame</em>, le balado de Valérie Deschamps, arrive sur Radio-Canada OHdio. La créatrice l’a annoncé elle-même en vidéo le 27 novembre : dès le lundi 7 décembre 2026, son balado rejoint la plateforme, avec sa saison 3.</p>
 
       <p>Le principe de <em>TeamMadame</em> est simple et redoutable : raconter les femmes marquantes de l’histoire, celles qu’on a oubliées, minimisées ou laissées dans les notes de bas de page, avec un regard féministe et beaucoup d’humour. Valérie Deschamps fait à peu près tout elle-même : idéation, recherche, rédaction, scénarisation, animation et montage. Les illustrations du balado sont signées Ève Courtois, et la musique, Dominic Brouillard.</p>
@@ -116,6 +121,11 @@
       <div class="sources-article">
         <p><strong>Sources :</strong> Valérie Deschamps et TeamMadame, annonce vidéo du 27 novembre 2026 (arrivée sur Radio-Canada OHdio le 7 décembre 2026, diffusion du lundi au vendredi à 16 h sur la nouvelle chaîne histoire, rattrapage sur OHdio, disponibilité aussi sur Spotify, Apple Podcasts et YouTube, deux nouveaux épisodes le jour du lancement, saison 3) ; TeamMadame, carrousel du 5 décembre 2026 (deuxième anniversaire du balado, illustrations d’Ève Courtois).</p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

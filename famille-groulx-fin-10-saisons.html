@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 18 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 18 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>C’est terminé pour <em>La famille Groulx</em>. Le dernier épisode de la 10e saison, diffusé jeudi soir sur Canal Vie, était aussi le tout dernier de l’émission. Tara, Pascal et leurs 13 enfants ne seront pas de retour pour une 11e saison l’an prochain.</p>
 
@@ -121,6 +126,11 @@
         <p><strong>Sources :</strong> Noovo Moi, « La famille Groulx annonce la fin de son émission après 10 ans à la télé », 18 décembre 2026 (pas de 11e saison, annonce à la fin du dernier épisode, surprise de l’équipe le 8 novembre, citation de Pascal, saisons sur Crave) ; Showbizz.net, « La famille Groulx prend fin après 10 saisons », 18 décembre 2026 (annonce jeudi lors du dernier épisode de la saison 10, montage des moments marquants, intégralité sur Crave) ; Monde de Stars, 18 décembre 2026 (10 saisons et 80 épisodes, aucune raison donnée).</p>
         <p><a href="https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/la-famille-groulx-annonce-la-fin-de-son-emission-apres-10-ans-a-la-tele/">L’annonce sur Noovo Moi</a> · <a href="https://showbizz.net/tele/cest-la-fin-pour-la-famille-groulx">La fin racontée par Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -284,5 +294,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

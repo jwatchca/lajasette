@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Créateurs · 12 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 12 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Mégan Brouillard termine 2026 avec un titre de plus. <em>POP! OU RIEN</em> l’a couronnée personnalité de l’année, et l’humoriste en a profité pour parler de la suite avec Marie-Josée Gauvin. Son premier spectacle, <em>Chiendent</em>, se terminera en 2027.</p>
 
@@ -114,6 +119,11 @@
         <p><strong>Sources :</strong> Noovo Moi, « Mégan Brouillard, personnalité POP de l’année », 11 décembre 2026 ; Noovo Moi, « Mégan Brouillard souligne la fin d’un grand chapitre », 11 décembre 2026 (fin de la tournée Chiendent en 2027, numéros écrits à 22 et 23 ans, rodage du deuxième spectacle, porte-parole d’Opération Nez rouge jusqu’au 31 décembre) ; Salut Bonjour, 18 novembre 2026 (plus de 230 représentations, près de 140 000 billets vendus) ; Noovo Moi, décembre 2026 (choristes improvisées avec Véronique Cloutier à Véronique et les Fantastiques).</p>
         <p><a href="https://www.noovomoi.ca:443/en-vedette/dans-vos-ecrans/article/megan-brouillard-souligne-le-fin-dun-grand-chapitre/">L’article de Noovo Moi</a> · <a href="https://www.salutbonjour.ca/2026/11/18/les-gens-vous-disent-des-secrets-je-vous-le-conseille--operation-nez-rouge-recherche-des-benevoles-partout-au-quebec-et-megan-brouillard-a-un-message-pour-ceux-qui-hesitent-encore">L’article de Salut Bonjour</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -277,5 +287,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

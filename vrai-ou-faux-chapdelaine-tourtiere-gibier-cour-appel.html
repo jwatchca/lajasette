@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Vrai ou faux ? · 20 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 20 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p class="verdict-article vrai">Vrai. Jocelyn Chapdelaine devra payer son amende pour une tourtière de gibier qu’il n’a jamais obtenue. La Cour d’appel a confirmé sa culpabilité vendredi après-midi, rapporte Radio-Canada.</p>
 
@@ -123,6 +128,11 @@
         <p><strong>Sources :</strong> Radio-Canada, « Tourtière au gibier : la Cour d’appel confirme la culpabilité de Jocelyn Chapdelaine », 18 décembre 2026 (annonce Spotted de janvier 2022, orignal et perdrix, tourtière jamais achetée, mandat de mars 2022 sur l’appartement et le cellulaire, décision des juges Beaupré, Cournoyer et Hardy vendredi après-midi, pouvoir discrétionnaire des juges sur la fouille d’un cellulaire, amende à payer, autre contestation peu probable) ; Droit-inc, « En Cour supérieure pour avoir voulu acheter une tourtière de gibier », 26 novembre 2024 (Noël du campeur du 25 juillet, citation sur les trois signes de piastre, trois agents, près de deux heures sur le cellulaire, amende de 2 500 $ qui monte à 3 800 $ avec les frais, aucune tourtière obtenue).</p>
         <p><a href="https://ici.radio-canada.ca/article/info/2308523/tourtiere-gibier-appel-rejette-chapdelaine">La décision rapportée par Radio-Canada</a> · <a href="https://droit-inc.com/conseils-carriere/nouvelles/en-cour-superieure-pour-avoir-voulu-acheter-une-tourtiere-de-gibier">Le dossier raconté par Droit-inc</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -286,5 +296,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

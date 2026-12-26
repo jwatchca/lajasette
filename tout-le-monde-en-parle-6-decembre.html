@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 6 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Ce soir à 20 h sur ICI Télé, Guy A. Lepage referme la saison d'automne de Tout le monde en parle, et la table est bien remplie pour la dernière émission avant la pause des Fêtes.</p>
 
       <figure class="photo-article">
@@ -117,6 +122,11 @@
         <p><strong>Sources :</strong> Centre de presse de Radio-Canada, « Tout le monde en parle : les invités du 6 décembre 2026 », 4 décembre 2026 (liste des invités, heure de diffusion) ; Noovo Moi, « Tout le monde en parle : découvrez les invités du 6 décembre ! », 4 décembre 2026 (liste des invités, 23e saison) ; Showbizz.net, « De la grande visite pour la dernière avant les Fêtes de Tout le monde en parle », 4 décembre 2026 (dernière émission avant la pause des Fêtes, fou du roi non révélé).</p>
         <p><a href="https://presse.radio-canada.ca/television/15015/tout-le-monde-en-parle-les-invites-du-6-decembre-2026/">Lire le communiqué de Radio-Canada</a> · <a href="https://www.noovomoi.ca/en-vedette/article/tout-le-monde-en-parle-decouvrez-les-invites-du-6-decembre/">Lire l'article de Noovo Moi</a> · <a href="https://showbizz.net/tele/de-la-grande-visite-pour-la-derniere-avant-les-fetes-de-tout-le-monde-en-parle">Lire l'article de Showbizz.net</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -283,5 +293,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

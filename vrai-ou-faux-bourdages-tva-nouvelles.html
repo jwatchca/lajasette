@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Variétés · 8 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 8 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p class="verdict-article vrai">Verdict : vrai, emballage gonflé</p>
 
       <p>« DERNIÈRE HEURE. Un nouveau visage très connu sera à la barre des bulletins à TVA Nouvelles. » La publication est apparue hier après-midi sur la page Facebook L'informateur, vers 15 h 47. Le ton est celui d'une alerte, comme si un événement venait de se produire. La suite est plus calme que l'annonce. Il s'agit d'un remplacement de vacances, annoncé par l'intéressé lui-même, et le nom du remplaçant n'apparaît même pas dans la publication.</p>
@@ -131,6 +136,11 @@
         <p><strong>Sources :</strong> 7 Jours, « Voici qui remplacera Hadi Hassin aux TVA 18h et TVA 22h », 7 décembre 2026 (l'annonce Instagram de Ludovick Bourdages et la confirmation de Hadi Hassin) ; Dernière Heure QC, « Un nouveau visage très connu sera à la barre des bulletins à TVA Nouvelles », 7 décembre 2026 (le même remplacement, durée non précisée) ; L'informateur, publication Facebook du 7 décembre 2026, vers 15 h 47 (la publication vérifiée).</p>
         <p><a href="https://www.7jours.ca/2026/12/07/voici-qui-remplacera-hadi-hassin-aux-tva-18h-et-tva-22h">Lire l'article de 7 Jours</a> · <a href="https://www.derniereheureqc.com/divertissement/vedette/un-nouveau-visage-tres-connu-sera-a-la-barre-des-bulletins-a-tva-nouvelles">Lire l'article de Dernière Heure QC</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -295,5 +305,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

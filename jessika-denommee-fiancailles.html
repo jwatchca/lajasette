@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Téléréalité · 6 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Jessika Dénommée a dit oui. L’ancienne candidate d’Occupation Double Grèce est fiancée à son amoureux, l’ancien hockeyeur québécois Jean-Sébastien Dea. Le couple a annoncé la nouvelle le 3 décembre, avec des images de la demande en mariage : à bord d’un catamaran, en pleine mer, au coucher du soleil, entourés de plusieurs de leurs amis.</p>
 
       <p>C’est Jessika elle-même qui a partagé la vidéo du moment sur ses réseaux sociaux, avec un message qui ne laisse aucun doute sur son bonheur : « <em>I SAID YES !!!</em> Je n’ai même pas les mots pour décrire à quel point je suis heureuse en ce moment. J’ai l’impression de vivre un rêve. Je suis sur un petit nuage! <em>I love you, my future husband.</em> »</p>
@@ -117,6 +122,11 @@
         <p><strong>Sources :</strong> Monde de Stars, « Fiançailles de rêve pour cette ancienne d’OD et son amoureux bien connu », 4 décembre 2026 (les publications du couple, citées dans l’article) ; Noovo Moi, « Jessika Dénommée reçoit une demande en mariage spectaculaire pendant ses vacances au chaud ! », 6 décembre 2026 ; HollywoodPQ, « Fiançailles pour Jessika Dénommée ».</p>
         <p><a href="https://www.mondedestars.com/potins/fiancailles-de-reve-pour-cette-ancienne-dod-et-son-amoureux-bien-connu">Lire l’article de Monde de Stars</a> · <a href="https://www.noovomoi.ca/en-vedette/article/jessika-denommee-recoit-une-demande-en-mariage-spectaculaire-pendant-ses-vacances/">Lire l’article de Noovo Moi</a> · <a href="https://hollywoodpq.com/fiancailles-pour-jessika-denommee/">Lire l’article d’HollywoodPQ</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -283,5 +293,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

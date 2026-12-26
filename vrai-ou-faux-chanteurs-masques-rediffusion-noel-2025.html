@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Vrai ou faux ? · 13 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 13 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p class="verdict-article vrai"><strong>Le verdict d’abord.</strong> Non, ce n’est pas un nouveau spécial de <em>Chanteurs masqués</em> ce soir. TVA rediffuse à 19 h le spécial Noël de 2025, et l’équipe de l’émission a tenu à le préciser sur ses réseaux sociaux après le spécial de dimanche dernier.</p>
 
@@ -121,6 +126,11 @@
         <p><strong>Sources :</strong> Chanteurs masqués, publication de l’équipe sur ses réseaux sociaux, citée par Vedette Québec le 12 décembre 2026 (rediffusion du spécial Noël 2025 le dimanche 13 décembre à 19 h sur TVA et TVA+, illico+ dès lundi, citation) ; Vedette Québec, 12 décembre 2026 (Sophie Grégoire en Fée des étoiles, finalistes de la cinquième saison, duo Steph Carse et Mélissa Bédard) ; Monde de Stars et 7 Jours, décembre 2026 (septième saison confirmée à l’automne 2027).</p>
         <p><a href="https://vedettequebec.com/2026/12/12/lequipe-chanteurs-masques-doit-faire-precision-apres-special-noel/">L’article de Vedette Québec</a> · <a href="https://www.mondedestars.com/tele/tva-confirme-le-retour-de-chanteurs-masques-pour-une-7e-saison">L’article de Monde de Stars</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -284,5 +294,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

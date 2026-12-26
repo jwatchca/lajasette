@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 22 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 22 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Chris Kreider est de retour ce soir. Le vétéran des Canadiens affronte les Blue Jackets à Columbus à 19 h, après avoir raté 18 matchs depuis sa blessure au bas du corps du 12 novembre. C’est le dernier match de Montréal avant la pause de Noël.</p>
 
@@ -119,6 +124,11 @@
         <p><strong>Sources :</strong> RDS, « Avant-match dès 18 h 15, Kreider de retour, Texier écope », 22 décembre 2026 (retour de Chris Kreider ce soir à Columbus à 19 h après 18 matchs ratés depuis une blessure au bas du corps le 12 novembre, troisième trio avec Jake Evans et Josh Anderson, Alexandre Texier laissé de côté avec deux buts en 37 sorties, David Reinbacher de retour et Adam Engström au Rocket de Laval, Kaiden Guhle et Ivan Demidov absents, Jacob Fowler partant, victoire de Montréal 5 à 2 à Columbus le 12 décembre, trois gains de suite des Blue Jackets, trois jours de congé avant Toronto samedi, citation de Kreider) ; TSN, « Canadiens F Kreider to return vs Blue Jackets after missing 18 games », 22 décembre 2026 (retour confirmé mardi à Columbus, dernier match avant la pause des Fêtes, Jacob Fowler partant).</p>
         <p><a href="https://www.rds.ca/hockey/canadiens/article/avant-match-des-18-h-15-le-retour-de-kreider-a-columbus/">L’avant-match de RDS</a> · <a href="https://www.tsn.ca/nhl/article/canadiens-f-kreider-to-return-vs-blue-jackets-after-missing-18-games/">Le retour confirmé sur TSN</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
         <div class="mini-cartes">
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

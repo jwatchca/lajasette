@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Sports · 9 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 9 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <p>Mardi soir au Centre Bell, les Canadiens ont perdu 5 à 3 contre les Golden Knights de Vegas. Aucun but en première période, puis une deuxième qui a basculé d'un bord puis de l'autre, et une troisième où Vegas a repris les devants pour de bon. C'est une huitième défaite en neuf matchs pour Montréal.</p>
 
@@ -118,6 +123,11 @@
         <p><strong>Sources :</strong> LNH, « VGK@MTL : Game recap », 9 décembre 2026 (sommaire du match, buteurs, 400e de Caufield, 500e de Dobson, retour de Guhle, tirs 37 à 23, prochain match) ; La Presse canadienne via TSN, « Larkin scores first with Canadiens, but slump continues with loss to Golden Knights », 9 décembre 2026 (huitième défaite en neuf matchs, unités spéciales, disette de Caufield, absence de Demidov).</p>
         <p><a href="https://www.nhl.com/canadiens/news/vgk-mtl-game-recap-dec-8-2026">Lire le sommaire de la LNH</a> · <a href="https://www.tsn.ca/nhl/article/larkin-scores-first-with-canadiens-but-slump-continues-with-loss-to-golden-knights/">Lire l’article de La Presse canadienne</a></p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -282,5 +292,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>

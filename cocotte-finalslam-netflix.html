@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="La Jasette">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -98,6 +98,11 @@
       <p class="meta">Créateurs · 6 décembre 2026</p>
       <p class="signature-article">Par La rédaction de La Jasette du village · 6 décembre 2026</p>
 
+      <div class="partage-article partage-article-haut">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
       <p>Il y avait une Québécoise dans le ring. Le 14 novembre 2026, à la Plénitude Arena de Nanterre, en France, la streameuse Cocotte, de son vrai nom Arianne Vallières, a participé à <em>The FinalSlam</em>, le grand gala de lutte des créateurs AmineMaTue et Squeezie, devant plus de 18 000 spectateurs.</p>
 
       <p>Cocotte faisait partie du <em>Rumble</em>, le match royal qui réunissait une trentaine de créateurs, dont Inoxtag, Mister V et Tibo InShape. C’est Nate Prince qui l’a remporté. En grande finale, Amine a battu Squeezie, dans un combat né d’un défi lancé un an plus tôt, pendant le marathon caritatif <em>Stream for Humanity</em>, qui avait récolté plus de 1,5 million d’euros pour Médecins sans frontières et le Secours populaire français.</p>
@@ -114,6 +119,11 @@
       <div class="sources-article">
         <p><strong>Sources :</strong> Lutte.Quebec, « The Final Slam : 18 000 spectateurs réunis dans un événement indy français », novembre 2026 (participation de Cocotte confirmée) ; TMDB, fiche de The FinalSlam (la carte complète, dont le <em>Rumble</em> avec Cocotte, et les résultats) ; JustWatch (disponibilité sur Netflix, vérifiée le 6 décembre 2026).</p>
       </div>
+      <div class="partage-article partage-article-bas">
+        <button class="bouton-partager" type="button" data-partager-article><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12L8.5 6.5M12 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Partager cet article</span></button>
+        <span class="partage-retour" role="status" aria-live="polite"></span>
+      </div>
+
 
       <div class="a-lire-aussi">
         <h2>À lire aussi</h2>
@@ -280,5 +290,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
+<script src="partage.js?v=1" defer></script>
 </body>
 </html>
