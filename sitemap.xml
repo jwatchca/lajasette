@@ -11,9 +11,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lajasetteduvillage.jwatch.ca/varietes.html</loc>
+    <loc>https://lajasetteduvillage.jwatch.ca/television.html</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lajasetteduvillage.jwatch.ca/cinema.html</loc>
   </url>
   <url>
     <loc>https://lajasetteduvillage.jwatch.ca/musique.html</loc>
