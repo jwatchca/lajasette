@@ -1607,3 +1607,92 @@ a.mini-carte[href="vrai-ou-faux-od-panama-parents.html"] img { object-position: 
     text-align: center;
   }
 }
+
+/* Recherche d'articles, présente dans l'en-tête de tout le site. */
+.bouton-recherche {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 46px;
+  padding: 0.55rem 0.9rem;
+  border: 2px solid var(--blanc-flash);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--blanc-flash);
+  font: inherit;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+}
+.bouton-recherche svg { width: 21px; height: 21px; flex: none; }
+.bouton-recherche:hover,
+.bouton-recherche[aria-expanded="true"] { background: var(--bleu-quebec); }
+.panneau-recherche {
+  border-top: 1px solid rgba(255,255,255,0.22);
+  background: var(--encre-potin);
+}
+.panneau-recherche[hidden] { display: none; }
+.recherche-int {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0.9rem 1rem 1.1rem;
+}
+.recherche-libelle {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--blanc-flash);
+  font-family: var(--police-motsymbole);
+  font-size: 0.82rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.recherche-champ {
+  width: 100%;
+  min-height: 54px;
+  padding: 0.75rem 1rem;
+  border: 3px solid var(--encre-potin);
+  border-radius: 14px;
+  background: var(--blanc-flash);
+  color: var(--encre-potin);
+  font: inherit;
+  font-size: 1.05rem;
+  box-shadow: 4px 4px 0 var(--bleu-quebec);
+}
+.recherche-champ:focus-visible {
+  outline: 4px solid var(--rose-punch);
+  outline-offset: 2px;
+}
+.recherche-aide {
+  margin: 0.55rem 0 0;
+  color: var(--gris-pale);
+  font-size: 0.9rem;
+}
+.recherche-resultats { display: grid; gap: 0.55rem; margin-top: 0.8rem; }
+.recherche-resultats:empty { margin-top: 0; }
+.recherche-resultat {
+  display: block;
+  padding: 0.75rem 0.9rem;
+  border: 2px solid var(--encre-potin);
+  border-radius: 12px;
+  background: var(--blanc-flash);
+  color: var(--encre-potin);
+  text-decoration: none;
+  box-shadow: 3px 3px 0 var(--bleu-quebec);
+}
+.recherche-resultat:hover { background: var(--bleu-tinte); color: var(--encre-potin); }
+.recherche-resultat strong { display: block; line-height: 1.35; }
+.recherche-meta {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--bleu-quebec);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.recherche-vide { margin: 0; color: var(--blanc-flash); font-weight: 700; }
+@media (max-width: 640px) {
+  .bouton-recherche { margin-left: auto; padding: 0.55rem 0.75rem; }
+  .bouton-recherche span { display: none; }
+  .bouton-burger { margin-left: 0; }
+}
